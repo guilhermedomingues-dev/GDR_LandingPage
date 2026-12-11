@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GDR landing page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="proto">Protótipo. Telas e números são de exemplo.</div>
+<nav>
+  <a class="logo" href="#topo" aria-label="GDR início">
+    <svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="15" r="6.5" fill="#F2B705"/><path d="M4 36 L16 22 M12 36 L20 22 M20 36 L24 22 M28 36 L28 22 M36 36 L32 22" stroke="#1E6B34" stroke-width="2.6" stroke-linecap="round"/></svg>
+    GDR
+  </a>
+  <a class="btn" href="#lista">Quero acesso</a>
+</nav>
+
+<header class="hero band c" id="topo">
+  <div class="wrap">
+    <h1>Sua fazenda na palma da mão.</h1>
+    <p class="sub">Tudo o que acontece na fazenda, no seu celular.</p>
+    <div class="acts"><a class="btn" href="#lista">Quero acesso primeiro</a><a class="link" href="#app">Ver o que ele faz ›</a></div>
+    <div class="phonebox">
+      <div class="phone" role="img" aria-label="Tela de exemplo do app GDR Gado de Corte">
+        <div class="scr">
+          <div class="sb"><span>6:42</span><span>Sem sinal · salvo</span></div>
+          <div class="ah"><b>Bom dia</b><span>Fazenda Boa Vista · 412 cabeças</span></div>
+          <div class="card warn"><b>Pasto 4 precisa de descanso</b><span>Mude o lote 3 amanhã.</span></div>
+          <div class="kp">
+            <div><em>GMD do mês</em><strong>0,82 kg</strong></div>
+            <div><em>Saldo do mês</em><strong>R$ 38 mil</strong></div>
+          </div>
+          <div class="card rows">
+            <div><span>Brinco 1027</span><span>0,91 kg/dia</span></div>
+            <div><span>Brinco 0988</span><span>0,77 kg/dia</span></div>
+            <div><span>Brinco 1102</span><span>0,84 kg/dia</span></div>
+          </div>
+          <div class="card"><b>Sal mineral no fim</b><span>Restam 6 sacos.</span></div>
+          <div class="tabbar">
+            <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/></svg>Rebanho</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c4-8 12-8 16 0"/></svg>Pasto</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16v12H4zM4 11h16"/></svg>Dinheiro</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="dor band c">
+  <div class="wrap">
+    <h2>Você sabe o que acontece na fazenda quando não está lá?</h2>
+    <p class="sub">Caderno some. Planilha mistura. O prejuízo aparece tarde.</p>
+  </div>
+</section>
+
+<section class="mods band" id="app">
+  <div class="wrap">
+    <div class="c"><h2>Tudo num lugar só.</h2><p class="sub">Simples para o peão. Completo para você.</p></div>
+    <div class="bento" id="mods"></div>
+  </div>
+</section>
+
+<section class="sinal band">
+  <div class="wrap panel">
+    <span class="pill"><i></i>Sem internet</span>
+    <h2>Funciona no meio do pasto.</h2>
+    <p class="sub">O peão anota sem sinal. Quando pega, tudo sobe sozinho.</p>
+  </div>
+</section>
+
+<section class="quem band">
+  <div class="wrap">
+    <div class="foto">Foto do Gui na fazenda</div>
+    <div class="txt c">
+      <h2>Feito por quem vive a fazenda.</h2>
+      <p class="sub">Sou o Gui, agrônomo. O GDR nasceu na fazenda da minha família, não numa empresa de software.</p>
+    </div>
+  </div>
+</section>
+
+<section class="fut band c">
+  <div class="wrap">
+    <h2>Um app só. A fazenda inteira.</h2>
+    <p class="sub">Escolha o que você produz.</p>
+    <div class="seg" role="tablist" id="seg"></div>
+    <div class="prod" id="prod" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="lista band c" id="lista">
+  <div class="wrap">
+    <h2>Seja dos primeiros.</h2>
+    <p class="sub">Quem entra primeiro ajuda a moldar o app.</p>
+    <form id="f" novalidate>
+      <div class="fields">
+        <label for="nome">Nome<input id="nome" autocomplete="name"></label>
+        <label for="zap">WhatsApp<input id="zap" type="tel" inputmode="tel" placeholder="(00) 00000-0000" autocomplete="tel"></label>
+        <fieldset class="chk"><legend>O que você produz?</legend>
+          <label><input type="checkbox" id="c-corte" value="corte" checked><span>Gado de corte</span></label>
+          <label><input type="checkbox" id="c-lav" value="lavoura"><span>Lavoura</span></label>
+          <label><input type="checkbox" id="c-leite" value="leite"><span>Leite</span></label>
+          <label><input type="checkbox" id="c-cav" value="cavalos"><span>Cavalos</span></label>
+        </fieldset>
+        <input type="text" name="site" id="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn" type="submit" id="send">Quero acesso primeiro</button>
+        <p class="err" id="err" role="alert"></p>
+        <small id="nota">Protótipo: aqui o envio fica desligado.</small>
+      </div>
+      <div class="ok" role="status">Pronto, você está na lista.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><h4>Contato</h4><a href="mailto:grupodominguesrural@gmail.com">grupodominguesrural@gmail.com</a></div>
+      <div><h4>WhatsApp</h4><a href="https://wa.me/5531981165880">(31) 9 8116-5880</a></div>
+      <div><h4>Instagram</h4><a href="https://www.instagram.com/grupo.domingues.rural/">@grupo.domingues.rural</a></div>
+    </div>
+    <div class="fl"><span>GDR · Grupo Domingues Rural</span><span>Sua fazenda na palma da mão.</span></div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
