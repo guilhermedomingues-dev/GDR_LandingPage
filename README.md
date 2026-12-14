@@ -11,7 +11,7 @@ python3 -m http.server 8000
 ```
 
 Precisa de um servidor (os módulos JS não rodam abrindo o arquivo direto).
-No GitHub Pages o site é publicado sozinho a cada push na `main`.
+O site fica na Vercel (https://gdr-landingpage.vercel.app) e é publicado sozinho a cada push na `main`.
 
 ## Onde fica cada coisa
 
