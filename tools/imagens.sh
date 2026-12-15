@@ -17,7 +17,7 @@ processa() {
   local src="$1" nome
   nome="$(basename "${src%.*}")"
   for w in "${LARGURAS[@]}"; do
-    magick "$src" -auto-orient -strip -resize "${w}x>" -quality 72 "$OUT/$nome-$w.avif"
+    magick "$src" -auto-orient -strip -resize "${w}x>" -quality 50 "$OUT/$nome-$w.avif"
     magick "$src" -auto-orient -strip -resize "${w}x>" -quality 78 "$OUT/$nome-$w.webp"
     magick "$src" -auto-orient -strip -resize "${w}x>" -quality 80 -interlace Plane "$OUT/$nome-$w.jpg"
   done

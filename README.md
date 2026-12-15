@@ -48,7 +48,9 @@ Para trocar um `{{PREENCHER}}` por número, tire a classe `todo` e coloque `data
 2. Rode `bash tools/imagens.sh hero-pasto-aereo` (ou `bash tools/imagens.sh` para todas). Precisa do ImageMagick 7.
 3. Se a proporção mudar, ajuste `width`/`height` da `<img>` no HTML.
 
-Fotos esperadas (as atuais são provisórias, geradas nos tons da paleta):
+4. Veja no celular se o assunto da foto aparece. Se não, ajuste em "Corte das fotos", no fim de `css/sections.css`.
+
+Fotos do site (as atuais são ilustrativas, geradas por IA; troque por fotos reais da fazenda quando tiver):
 
 | Arquivo | Onde aparece | Sugestão |
 |---|---|---|

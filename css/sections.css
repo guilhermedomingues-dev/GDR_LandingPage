@@ -98,7 +98,8 @@
   position: absolute; inset: 0; pointer-events: none;
   background:
     linear-gradient(180deg, rgba(14,21,16,.55) 0%, rgba(14,21,16,0) 28%),
-    linear-gradient(0deg, rgba(14,21,16,.82) 0%, rgba(14,21,16,.25) 45%, rgba(14,21,16,0) 70%);
+    linear-gradient(0deg, rgba(14,21,16,.88) 0%, rgba(14,21,16,.5) 45%, rgba(14,21,16,0) 78%),
+    linear-gradient(90deg, rgba(14,21,16,.4) 0%, rgba(14,21,16,0) 62%);
 }
 .hero__content {
   position: relative;
@@ -322,7 +323,7 @@
 @media (hover: hover) { .card--photo:hover img { transform: scale(1.05); } }
 .card--photo::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(0deg, rgba(14,21,16,.8) 0%, rgba(14,21,16,.1) 55%, rgba(14,21,16,0) 100%);
+  background: linear-gradient(0deg, rgba(14,21,16,.9) 0%, rgba(14,21,16,.6) 38%, rgba(14,21,16,0) 72%);
 }
 .card__over { display: grid; gap: 10px; }
 .card__over .ic--lg { margin-bottom: 14px; }
@@ -408,8 +409,8 @@
 .gallery__item figcaption {
   position: absolute; left: 0; right: 0; bottom: 0;
   padding: 80px clamp(24px, 3vw, 40px) clamp(24px, 3vw, 36px);
-  background: linear-gradient(0deg, rgba(0,0,0,.65), rgba(0,0,0,0));
-  font-size: var(--fs-lead); line-height: 1.35; color: rgba(255,255,255,.82);
+  background: linear-gradient(0deg, rgba(0,0,0,.84), rgba(0,0,0,.62) 50%, rgba(0,0,0,0));
+  font-size: var(--fs-lead); line-height: 1.35; color: rgba(255,255,255,.92);
 }
 .gallery__item figcaption b { color: #fff; font-weight: 600; }
 
@@ -505,15 +506,15 @@
 @media (hover: hover) { .seg-card:hover img { transform: scale(1.05); } }
 .seg-card::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(0deg, rgba(14,21,16,.85) 0%, rgba(14,21,16,.15) 55%, rgba(14,21,16,.35) 100%);
+  background: linear-gradient(0deg, rgba(14,21,16,.92) 0%, rgba(14,21,16,.74) 36%, rgba(14,21,16,.08) 66%, rgba(14,21,16,.35) 100%);
 }
-.seg-card:not(.seg-card--live) img { filter: saturate(.55); }
+.seg-card:not(.seg-card--live) img { filter: saturate(.8); }
 .seg-card__body { height: 100%; display: flex; flex-direction: column; gap: 12px; padding: clamp(24px, 2.4vw, 32px); }
 .seg-card__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: auto; }
 .seg-card__num { font-size: 14px; font-weight: 500; letter-spacing: .06em; color: rgba(255,255,255,.8); }
 .seg-card .ic--lg { color: var(--field-light); margin-bottom: 6px; }
 .seg-card h3 { font: 700 clamp(28px, 2.6vw, 40px)/1 var(--font-display); letter-spacing: -.03em; }
-.seg-card p { color: rgba(255,255,255,.8); max-width: 28ch; }
+.seg-card p { color: rgba(255,255,255,.9); max-width: 28ch; }
 
 /* modo pinado (desktop com movimento): o JS move a trilha */
 .segmentos.is-pinned .segmentos__viewport { overflow: visible; scroll-snap-type: none; }
@@ -679,3 +680,21 @@
   .footer__cols > div:not(.footer__brand) p { min-height: 44px; font-size: 16px; }
   .footer__legal { margin-top: 40px; }
 }
+
+/* ---------- Corte das fotos ----------
+   Quando a foto não cabe inteira, mostra a parte que importa (horizontal, vertical). Ajuste ao trocar uma foto. */
+img[src*="ronda-pasto"] { object-position: 80% 50%; }
+img[src*="fechamento-mes"] { object-position: 88% 50%; }
+img[src*="cuidados-casco"] { object-position: 25% 50%; }
+img[src*="curral-pesagem"] { object-position: 70% 50%; }
+img[src*="vacinacao-lote"] { object-position: 62% 50%; }
+img[src*="plantio-lavoura"] { object-position: 42% 50%; }
+img[src*="aplicacao-lavoura"] { object-position: 60% 50%; }
+img[src*="cocheira-manha"] { object-position: 25% 50%; }
+img[src*="ordenha-manha"] { object-position: 32% 50%; }
+img[src*="trato-vacas"] { object-position: 25% 50%; }
+img[src*="treino-pista"] { object-position: 68% 50%; }
+img[src*="hero-pasto-aereo"] { object-position: 65% 50%; }
+img[src*="cta-por-do-sol-aereo"] { object-position: 22% 50%; }
+img[src*="gado-nelore-close"] { object-position: 50% 25%; }
+img[src*="familia-fazenda"] { object-position: 50% 74%; }
