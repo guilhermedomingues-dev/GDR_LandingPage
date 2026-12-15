@@ -136,9 +136,9 @@
 }
 
 /* ---------- 3. Manifesto ---------- */
-/* Manifesto, Desafios e App têm o mesmo fundo: sem isso as margens se somam e abrem um vão */
+/* Manifesto, Desafios e Escolha do ramo têm o mesmo fundo: sem isso as margens se somam e abrem um vão */
 .manifesto, #desafios { padding-bottom: var(--section-join); }
-#desafios, .hub { padding-top: var(--section-join); }
+#desafios, .escolha { padding-top: var(--section-join); }
 .manifesto__text {
   font-family: var(--font-display);
   font-weight: 600;
@@ -321,42 +321,25 @@
 .card__seg { font-size: 13px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; opacity: .78; }
 .card--line .card__seg, .card--sage .card__seg { color: var(--field-deep); opacity: 1; }
 
-/* ---------- 5. App único com IA ---------- */
-.hub__grid { display: grid; grid-template-columns: 6fr 5fr; gap: clamp(40px, 7vw, 112px); align-items: center; }
-.hub__text .display { font-size: clamp(40px, 5vw, 72px); max-width: 14ch; }
-.hub__text .lead { margin-top: 28px; max-width: 40ch; }
-.hub__ai { display: flex; gap: 12px; align-items: flex-start; margin-top: 24px; font-size: 17px; line-height: 1.45; color: var(--ink); max-width: 40ch; }
-.hub__ai .ic { flex: none; width: 22px; height: 22px; margin-top: 1px; color: var(--field-deep); }
+/* ---------- 5. Escolha do ramo ---------- */
+.escolha__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 6vw, 96px); align-items: end; }
+.escolha .display { font-size: clamp(40px, 5vw, 72px); }
+.escolha .lead { max-width: 40ch; }
 /* Seletor de ramo: troca o tour e a galeria que vêm a seguir (js/ui/ramos.js) */
-.hub__ramos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; padding: 0; border: 0; }
-.hub__ramos legend { padding: 0; margin-bottom: 14px; font-size: 15px; color: var(--muted); }
-.hub__ramos label { position: relative; cursor: pointer; }
-.hub__ramos input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
-.hub__ramos span {
+.ramos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; padding: 0; border: 0; }
+.ramos legend { padding: 0; margin-bottom: 14px; font-size: 15px; color: var(--muted); }
+.ramos label { position: relative; cursor: pointer; }
+.ramos input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.ramos span {
   display: flex; align-items: center; min-height: 44px; padding: 0 18px;
   border-radius: var(--r-pill); font-size: 15px; font-weight: 500;
   background: #fff; box-shadow: inset 0 0 0 1px var(--line);
   transition: background-color .4s var(--ease-out), color .4s var(--ease-out), box-shadow .4s var(--ease-out);
 }
-.hub__ramos label:hover span { box-shadow: inset 0 0 0 1px var(--field-deep); }
-.hub__ramos input:checked + span { background: var(--field-deep); color: #fff; box-shadow: none; }
-.hub__ramos input:focus-visible + span { outline: 2px solid var(--field); outline-offset: 3px; }
-.hub__chat {
-  display: flex; flex-direction: column; gap: 12px;
-  padding: clamp(22px, 2.6vw, 32px);
-  border-radius: var(--r-card-lg);
-  background: var(--ink); color: #F2F5EF;
-  box-shadow: 0 40px 80px -40px rgba(31, 58, 36, .45);
-}
-.chat__head { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; margin-bottom: 4px; border-bottom: 1px solid var(--line-dark); }
-.chat__head img { width: 28px; height: auto; }
-.chat__head b { font: 700 18px/1 var(--font-display); letter-spacing: -.02em; }
-.chat__head span { margin-left: auto; font-size: 13px; color: var(--muted-dark); }
-.chat__msg { max-width: 88%; padding: 12px 16px; border-radius: 20px 20px 20px 6px; background: rgba(255, 255, 255, .08); font-size: 15px; line-height: 1.45; color: #DDE5D8; }
-.chat__msg b { color: var(--field-light); font-weight: 600; }
-.chat__msg--me { align-self: flex-end; border-radius: 20px 20px 6px 20px; background: var(--field-deep); color: #fff; }
-.hub__chat figcaption { margin-top: 6px; text-align: center; font-size: 12px; color: var(--muted-dark); letter-spacing: .03em; }
-@media (max-width: 899.98px) { .hub__grid { grid-template-columns: 1fr; } }
+.ramos label:hover span { box-shadow: inset 0 0 0 1px var(--field-deep); }
+.ramos input:checked + span { background: var(--field-deep); color: #fff; box-shadow: none; }
+.ramos input:focus-visible + span { outline: 2px solid var(--field); outline-offset: 3px; }
+@media (max-width: 899.98px) { .escolha__grid { grid-template-columns: 1fr; } }
 
 /* ---------- Destaques (galeria com autoplay) ---------- */
 .gallery { margin-top: clamp(48px, 6vw, 80px); }
@@ -499,7 +482,7 @@
 
 /* ---------- 7. Números ---------- */
 .stats {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap);
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap);
   margin-top: clamp(56px, 8vw, 112px);
 }
 .stat {
@@ -524,7 +507,7 @@
 }
 .stat dd .todo { font-size: 20px; line-height: 3; letter-spacing: 0; -webkit-text-fill-color: #D9A672; }
 .stat dt { position: relative; margin-top: 18px; font-size: 16px; color: var(--muted-dark); max-width: 20ch; }
-@media (max-width: 899.98px) { .stats { grid-template-columns: 1fr 1fr; row-gap: 48px; } }
+@media (max-width: 899.98px) { .stats { grid-template-columns: 1fr 1fr; row-gap: 48px; } .stat:last-child { grid-column: span 2; } }
 
 /* ---------- 8. Origem ---------- */
 .origem__grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 7vw, 120px); align-items: center; }

@@ -66,7 +66,7 @@ Fotos esperadas (as atuais são provisórias, geradas nos tons da paleta):
 
 ## Apps de cada ramo
 
-O seletor da seção "Um app só" mostra um bloco `<div data-ramo="...">` por vez (`corte`, `safra`, `leite`, `elite`).
+O seletor da seção "Escolha o ramo" (`#apps`) mostra um bloco `<div data-ramo="...">` por vez (`corte`, `safra`, `leite`, `elite`).
 Cada bloco tem o tour com o notebook e a galeria "Um dia...". Mantenha 5 etapas em todos: assim a altura da página não muda na troca.
 Quando um ramo for lançado, tire o "Em breve" do bloco dele e do card na seção Ramos.
 

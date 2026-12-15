@@ -33,15 +33,16 @@ Escreva em português do Brasil, como uma conversa entre pessoas que trabalham n
 |---|---|---|
 | Funcionamento offline com sincronização automática | Pega até onde o sinal num chega, sô | Anota sem sinal e sobe tudo quando ele volta |
 | Dashboard com insights em tempo real | Ocê bate o olho e já sabe das coisa | Abra e veja como está a fazenda |
-| Plataforma multissegmento integrada | Um trem só pra roça inteira | Um app só para a fazenda inteira |
+| Plataforma multissegmento integrada | Um trem só pra roça inteira | Tudo da fazenda anotado no mesmo lugar |
 
 - Frases curtas e diretas, uma ideia por frase.
-- Termos comuns do campo e do celular podem ser usados: "safra", "manejo", "app", "celular", "internet". "IA" também pode, desde que o texto explique na prática o que ela faz.
+- Termos comuns do campo e do celular podem ser usados: "safra", "manejo", "app", "celular", "internet".
 - A regra vale para tudo que o visitante lê, inclusive botões, menu, perguntas frequentes, textos alternativos das imagens e descrição do Google.
 
 ## Informações verdadeiras
 
-- Só o GDR Gado de Corte existe hoje. Safra, Leite, Elite, o app único e a IA ainda não foram desenvolvidos: sempre que aparecerem, marque "Em breve" até serem lançados.
+- Só o GDR Gado de Corte existe hoje. Safra, Leite e Elite ainda não foram desenvolvidos: sempre que aparecerem, marque "Em breve" até serem lançados.
+- Cada ramo tem o seu próprio app. O app geral que juntaria todos (o "Hub") e a IA dele foram suspensos: não cite nenhum dos dois no site.
 - Os dados das telas do notebook são de exemplo e precisam continuar identificados assim.
 - Não invente números, clientes, depoimentos, preços nem prazos. Se faltar um dado, pergunte.
 - Não volte a colocar números da fazenda da família (hectares, cabeças, anos de pecuária). A história da família na seção Origem pode ficar.

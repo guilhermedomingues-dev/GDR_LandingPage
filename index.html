@@ -66,7 +66,6 @@
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7-7.1l.8.8.8-.8a5 5 0 0 1 7 7.1z"/></symbol>
     <symbol id="i-tree" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4"/><path d="M6 16v-4h12v4"/></symbol>
     <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="7"/><path d="M12 14V10"/><path d="M10 3h4"/></symbol>
-    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
     <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
   </defs>
 </svg>
@@ -82,7 +81,7 @@
     </a>
     <nav class="nav__links" aria-label="Seções" id="nav-menu">
       <a href="#desafios">Desafios</a>
-      <a href="#app">O app</a>
+      <a href="#apps">Os apps</a>
       <a href="#segmentos">Ramos</a>
       <a href="#origem">Origem</a>
       <a href="#faq">Perguntas</a>
@@ -197,30 +196,23 @@
   </div>
 </section>
 
-<!-- 5. APP ÚNICO COM IA -->
-<section class="hub section" id="app" aria-labelledby="hub-titulo">
-  <div class="container hub__grid">
-    <div class="hub__text" data-reveal>
-      <p class="eyebrow">Em breve · Um app só</p>
-      <h2 id="hub-titulo" class="display">A fazenda inteira.<br>Num app só.</h2>
-      <p class="lead">Gado, lavoura, leite e cavalos vão ficar no mesmo lugar. Quem tem mais de uma atividade vai usar o mesmo app, sem baixar outro.</p>
-      <p class="hub__ai"><svg class="ic"><use href="#i-sparkle"/></svg>E com IA: você vai perguntar do seu jeito e ver a fazenda resumida em segundos.</p>
-      <fieldset class="hub__ramos" data-ramo-seletor>
-        <legend>Escolha um ramo e veja como é por dentro:</legend>
+<!-- 5. ESCOLHA DO RAMO: troca os blocos [data-ramo] da seção 6 -->
+<section class="escolha section" id="apps" aria-labelledby="escolha-titulo">
+  <div class="container escolha__grid" data-reveal>
+    <div>
+      <p class="eyebrow">Os apps do GDR</p>
+      <h2 id="escolha-titulo" class="display">Escolha o ramo.<br>Veja por dentro.</h2>
+    </div>
+    <div>
+      <p class="lead">Cada ramo tem o seu app, feito para o trabalho daquele campo. Começamos pelo gado de corte. Os outros chegam em breve.</p>
+      <fieldset class="ramos" data-ramo-seletor>
+        <legend>Qual você quer ver?</legend>
         <label><input type="radio" name="ramo" value="corte" checked><span>GDR Gado de Corte</span></label>
         <label><input type="radio" name="ramo" value="safra"><span>GDR Safra</span></label>
         <label><input type="radio" name="ramo" value="leite"><span>GDR Leite</span></label>
         <label><input type="radio" name="ramo" value="elite"><span>GDR Elite</span></label>
       </fieldset>
     </div>
-    <figure class="hub__chat" data-reveal="self" role="img" aria-label="Exemplo de conversa com a IA do GDR, com dados ilustrativos">
-      <div class="chat__head"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><span>Fazenda Boa Vista</span></div>
-      <p class="chat__msg chat__msg--me">Como está meu gado de corte?</p>
-      <p class="chat__msg">412 cabeças ganhando <b>0,82 kg por dia</b>, acima da meta. O Pasto 8 passou do ponto: mude o Lote 5 hoje. O sal mineral acaba em 6 dias.</p>
-      <p class="chat__msg chat__msg--me">E a lavoura?</p>
-      <p class="chat__msg">Talhão 3 com custo <b>8% acima</b> do previsto. Vale rever a adubação antes do próximo plantio.</p>
-      <figcaption>Em breve · conversa e dados de exemplo</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -1443,7 +1435,6 @@
     <dl class="stats">
       <div class="stat" data-stat><dt>ramos para o agro</dt><dd><span data-count="4">4</span></dd></div>
       <div class="stat" data-stat><dt>barras de sinal para registrar no pasto</dt><dd><span data-count="0" data-from="4">0</span></dd></div>
-      <div class="stat" data-stat><dt>app para a fazenda inteira, em breve</dt><dd><span data-count="1">1</span></dd></div>
       <div class="stat" data-stat><dt>fazendas usando o GDR</dt><dd><span class="todo">{{PREENCHER}}</span></dd></div>
     </dl>
   </div>
@@ -1481,14 +1472,6 @@
       <details class="acc">
         <summary>O GDR é só para gado?<svg class="ic"><use href="#i-plus"/></svg></summary>
         <div class="acc__body"><p>Não. O GDR é um grupo com um ramo para cada campo: gado de corte, lavoura, leite e animais de elite. O gado de corte vem primeiro e os outros chegam em seguida.</p></div>
-      </details>
-      <details class="acc">
-        <summary>Preciso de um app para cada atividade?<svg class="ic"><use href="#i-plus"/></svg></summary>
-        <div class="acc__body"><p>Não vai precisar. Estamos preparando um app só: quem tem gado e lavoura vai ver tudo no mesmo lugar. Hoje, o que já existe é o GDR Gado de Corte.</p></div>
-      </details>
-      <details class="acc">
-        <summary>O que a IA vai fazer?<svg class="ic"><use href="#i-plus"/></svg></summary>
-        <div class="acc__body"><p>Ela chega em breve. Você vai perguntar do seu jeito, como “como está meu gado?”, e ela vai responder com os números da sua fazenda e o que precisa de atenção.</p></div>
       </details>
       <details class="acc">
         <summary>Funciona sem internet?<svg class="ic"><use href="#i-plus"/></svg></summary>
@@ -1544,7 +1527,7 @@
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
-      <a href="#desafios">Desafios</a><a href="#app">O app</a><a href="#segmentos">Ramos</a><a href="#origem">Origem</a><a href="#faq">Perguntas</a>
+      <a href="#desafios">Desafios</a><a href="#apps">Os apps</a><a href="#segmentos">Ramos</a><a href="#origem">Origem</a><a href="#faq">Perguntas</a>
     </nav>
     <div>
       <h2>Ramos</h2>
