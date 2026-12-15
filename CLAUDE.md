@@ -43,7 +43,8 @@ Escreva em português do Brasil, como uma conversa entre pessoas que trabalham n
 
 ## Informações verdadeiras
 
-- Só o GDR Pecuária existe hoje. Safra, Leite e Elite ainda não foram desenvolvidos: sempre que aparecerem, marque "Em breve" até serem lançados.
+- O GDR Pecuária está em **fase de testes** e será lançado em breve: não diga que ele está disponível ou pronto.
+- Safra, Leiteiro e Elite ainda não foram desenvolvidos: sempre que aparecerem, marque "Em breve" até serem lançados.
 - Cada ramo tem o seu próprio app. O app geral que juntaria todos (o "Hub") e a IA dele foram suspensos: não cite nenhum dos dois no site.
 - Os dados das telas do notebook são de exemplo e precisam continuar identificados assim.
 - Não invente números, clientes, depoimentos, preços nem prazos. Se faltar um dado, pergunte.
