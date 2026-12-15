@@ -185,6 +185,8 @@
   will-change: transform;
 }
 .giant span:last-child { align-self: flex-end; }
+/* palavra comprida: menor para caber; o respiro em cima evita cortar o acento */
+.giant .giant__long { font-size: .66em; line-height: .84; padding-top: .16em; }
 
 .tour__device {
   position: relative; z-index: 1;

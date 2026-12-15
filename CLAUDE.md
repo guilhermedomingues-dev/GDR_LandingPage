@@ -10,14 +10,15 @@ Os ramos do grupo:
 
 | Ramo | Para quem |
 |---|---|
-| GDR Gado de Corte | Pecuária de corte (o primeiro ramo) |
+| GDR Pecuária | Gado de corte (o primeiro ramo) |
 | GDR Safra | Lavoura: soja, milho e cana |
 | GDR Leite | Gado leiteiro |
 | GDR Elite | Cavalos e animais de elite |
 
+- **GDR Pecuária** é o nome oficial e definitivo do app de gado de corte. Não use "GDR Gado de Corte". A expressão "gado de corte" continua valendo para falar da atividade.
 - O público do GDR Elite se chama **"animais de elite"**. Não use "animais de esporte".
 - Abertura, manifesto, menu, chamada final, rodapé, título e descrição da página falam do grupo e do agro como um todo.
-- Um ramo pode ter destaque na seção dele ou servir de exemplo, desde que fique claro que é **um dos ramos**. O Gado de Corte aparece como "por onde começamos", não como o produto do site.
+- Um ramo pode ter destaque na seção dele ou servir de exemplo, desde que fique claro que é **um dos ramos**. O GDR Pecuária aparece como "por onde começamos", não como o produto do site.
 - Em textos gerais, não use palavras que só servem para um setor ("rebanho", "brinco", "arroba", "talhão"). Prefira "fazenda", "campo", "produção", "quem produz".
 - Ao criar ou mudar uma seção, pergunte: quem planta soja ou cria cavalo também se reconhece aqui? Se não, reescreva ou leve o texto para a seção do ramo.
 
@@ -41,7 +42,7 @@ Escreva em português do Brasil, como uma conversa entre pessoas que trabalham n
 
 ## Informações verdadeiras
 
-- Só o GDR Gado de Corte existe hoje. Safra, Leite e Elite ainda não foram desenvolvidos: sempre que aparecerem, marque "Em breve" até serem lançados.
+- Só o GDR Pecuária existe hoje. Safra, Leite e Elite ainda não foram desenvolvidos: sempre que aparecerem, marque "Em breve" até serem lançados.
 - Cada ramo tem o seu próprio app. O app geral que juntaria todos (o "Hub") e a IA dele foram suspensos: não cite nenhum dos dois no site.
 - Os dados das telas do notebook são de exemplo e precisam continuar identificados assim.
 - Não invente números, clientes, depoimentos, preços nem prazos. Se faltar um dado, pergunte.

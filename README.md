@@ -55,7 +55,7 @@ Fotos esperadas (as atuais são provisórias, geradas nos tons da paleta):
 | `hero-pasto-aereo` | Hero | Drone, pasto com gado de corte, 2400 px+ |
 | `gado-nelore-close` | Card do hero e bento | Nelore de perto, com brinco |
 | `pasto-rodizio-aereo` | Bento | Piquetes vistos de cima |
-| `curral-pesagem`, `ronda-pasto`, `vacinacao-lote` | Galeria do Gado de Corte | 16:10 |
+| `curral-pesagem`, `ronda-pasto`, `vacinacao-lote` | Galeria do Pecuária | 16:10 |
 | `lavoura-amanhecer`, `plantio-lavoura`, `aplicacao-lavoura` | Galeria do Safra | 16:10 |
 | `ordenha-manha`, `trato-vacas`, `ordenha-tarde` | Galeria do Leite | 16:10 |
 | `cocheira-manha`, `treino-pista`, `cuidados-casco` | Galeria do Elite | 16:10 |
@@ -66,7 +66,7 @@ Fotos esperadas (as atuais são provisórias, geradas nos tons da paleta):
 
 ## Apps de cada ramo
 
-O seletor da seção "Escolha o ramo" (`#apps`) mostra um bloco `<div data-ramo="...">` por vez (`corte`, `safra`, `leite`, `elite`).
+O seletor da seção "Escolha o ramo" (`#apps`) mostra um bloco `<div data-ramo="...">` por vez (`pecuaria`, `safra`, `leite`, `elite`).
 Cada bloco tem o tour com o notebook e a galeria "Um dia...". Mantenha 5 etapas em todos: assim a altura da página não muda na troca.
 Quando um ramo for lançado, tire o "Em breve" do bloco dele e do card na seção Ramos.
 

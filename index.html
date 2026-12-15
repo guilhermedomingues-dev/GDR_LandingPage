@@ -207,7 +207,7 @@
       <p class="lead">Cada ramo tem o seu app, feito para o trabalho daquele campo. Começamos pelo gado de corte. Os outros chegam em breve.</p>
       <fieldset class="ramos" data-ramo-seletor>
         <legend>Qual você quer ver?</legend>
-        <label><input type="radio" name="ramo" value="corte" checked><span>GDR Gado de Corte</span></label>
+        <label><input type="radio" name="ramo" value="pecuaria" checked><span>GDR Pecuária</span></label>
         <label><input type="radio" name="ramo" value="safra"><span>GDR Safra</span></label>
         <label><input type="radio" name="ramo" value="leite"><span>GDR Leite</span></label>
         <label><input type="radio" name="ramo" value="elite"><span>GDR Elite</span></label>
@@ -219,21 +219,21 @@
 <!-- 6. OS APPS DE CADA RAMO: o seletor da seção 5 mostra um bloco [data-ramo] por vez.
      Cada bloco tem o tour com o notebook e a galeria "Um dia...". Mantenha 5 etapas em todos. -->
 
-<!-- RAMO: GDR GADO DE CORTE (padrão) -->
-<div data-ramo="corte">
+<!-- RAMO: GDR PECUÁRIA (padrão) -->
+<div data-ramo="pecuaria">
 <section class="sistema theme-night" id="sistema" aria-labelledby="sistema-titulo" data-tour>
   <div class="tour__stage" aria-hidden="false">
     <div class="giant" aria-hidden="true" data-giant>
-      <span data-giant-row="1">CAMPO</span>
+      <span class="giant__long" data-giant-row="1">PECUÁRIA</span>
       <span data-giant-row="2">GDR</span>
     </div>
     <div class="tour__device" data-tour-device>
-      <div class="device" role="img" aria-label="Tela ilustrativa do sistema GDR Gado de Corte, com dados de exemplo">
+      <div class="device" role="img" aria-label="Tela ilustrativa do sistema GDR Pecuária, com dados de exemplo">
         <div class="device__lid">
           <div class="device__screen" data-scale-box>
             <div class="app" aria-hidden="true">
               <aside class="app__side">
-                <div class="app__brand"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><small>Gado de Corte</small></div>
+                <div class="app__brand"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><small>Pecuária</small></div>
                 <ul class="app__nav">
                   <li data-nav-screen="rebanho" class="is-active"><svg class="ic"><use href="#i-tag"/></svg>Rebanho</li>
                   <li data-nav-screen="pesagens"><svg class="ic"><use href="#i-scale"/></svg>Pesagens</li>
@@ -392,7 +392,7 @@
   <div class="tour__steps container">
     <div class="step step--intro" data-step="intro">
       <div class="step__box">
-      <p class="eyebrow">Primeiro ramo · GDR Gado de Corte</p>
+      <p class="eyebrow">Primeiro ramo · GDR Pecuária</p>
       <h2 id="sistema-titulo" class="display">Começamos<br>pelo boi.</h2>
       <p class="lead">É o que vivemos todo dia na fazenda da família. Cada animal, cada pasto, cada real.</p>
     </div>
@@ -1377,8 +1377,8 @@
           <div class="seg-card__body">
             <div class="seg-card__top"><span class="seg-card__num">01</span><span class="chip chip--live">Disponível</span></div>
             <svg class="ic ic--lg"><use href="#i-tag"/></svg>
-            <h3>GDR Gado de Corte</h3>
-            <p>Rebanho, pesagens, sanidade, pastagens e financeiro.</p>
+            <h3>GDR Pecuária</h3>
+            <p>Gado de corte: rebanho, pesagens, sanidade, pastagens e financeiro.</p>
           </div>
         </li>
         <li class="seg-card">
@@ -1531,7 +1531,7 @@
     </nav>
     <div>
       <h2>Ramos</h2>
-      <p>GDR Gado de Corte</p><p>GDR Safra</p><p>GDR Leite</p><p>GDR Elite</p>
+      <p>GDR Pecuária</p><p>GDR Safra</p><p>GDR Leite</p><p>GDR Elite</p>
     </div>
     <div>
       <h2>Contato</h2>
