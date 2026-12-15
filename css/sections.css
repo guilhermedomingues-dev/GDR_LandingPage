@@ -114,18 +114,6 @@
 }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
 
-.hero__card {
-  flex: none;
-  width: 330px;
-  padding: 12px 20px 12px 12px;
-  display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: center;
-}
-.hero__card-img { aspect-ratio: 1; border-radius: 16px; overflow: hidden; }
-.hero__card-img img { width: 100%; height: 100%; object-fit: cover; }
-.hero__card-label { font-size: 12px; color: rgba(255,255,255,.78); margin-bottom: 4px; }
-.hero__card-value { font: 600 22px/1.15 var(--font-display); letter-spacing: -.02em; }
-.hero__card-value small { display: block; font: 400 13px/1.3 var(--font-text); letter-spacing: 0; color: rgba(255,255,255,.78); }
-
 .hero__scroll {
   position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%);
   display: flex; flex-direction: column; align-items: center; gap: 12px;
@@ -140,7 +128,6 @@
 
 @media (max-width: 899.98px) {
   .hero__content { flex-direction: column; align-items: stretch; justify-content: flex-end; gap: 32px; }
-  .hero__card { width: 100%; max-width: 420px; }
   .hero__scroll { display: none; }
 }
 @media (max-width: 599.98px) {
@@ -154,40 +141,21 @@
   font-family: var(--font-display);
   font-weight: 600;
   font-size: var(--fs-manifesto);
-  line-height: 1.1;
+  line-height: 1.16;
   letter-spacing: -.03em;
-  max-width: 1120px;
+  max-width: 16em; /* coluna à esquerda, passando um pouco do centro */
   font-variation-settings: "opsz" 72;
 }
-/* Trecho longo em Inter: mais legível; um pouco menor porque a Inter é mais larga */
+/* Inter no trecho longo, na mesma linha do início; .9em iguala a altura visual das duas fontes */
 .manifesto__body {
-  display: block;
-  margin-top: .7em;
   font-family: var(--font-text);
   font-weight: 500;
-  font-size: .8em;
-  line-height: 1.3;
-  letter-spacing: -.02em;
+  font-size: .9em;
+  letter-spacing: -.035em;
   font-variation-settings: normal;
 }
 .manifesto__text em { font-style: normal; color: var(--field-deep); }
 .manifesto__text .w { display: inline; }
-
-.stats-row {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap);
-  margin-top: clamp(64px, 9vw, 120px);
-}
-.stat-sm {
-  display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 10px;
-  padding-top: 20px; border-top: 1px solid var(--line);
-}
-.stat-sm dd {
-  font: 700 clamp(44px, 5.4vw, 76px)/1 var(--font-display);
-  letter-spacing: -.04em;
-}
-.stat-sm dd.todo { font-size: 18px; line-height: 2.2; }
-.stat-sm dt { font-size: 15px; color: var(--muted); max-width: 18ch; }
-@media (max-width: 767.98px) { .stats-row { grid-template-columns: 1fr 1fr; row-gap: 36px; } }
 
 /* ---------- 4. O sistema (tour com mockup fixo) ---------- */
 .sistema { position: relative; }
@@ -196,12 +164,11 @@
   height: 100svh;
   overflow: hidden;
   display: grid; align-items: center;
-  padding-inline: var(--gutter);
-  max-width: calc(var(--max) + var(--gutter) * 2);
-  margin-inline: auto;
+  /* topo: centraliza abaixo do header; lados: alinha com o .container, deixando o fundo ir de ponta a ponta */
+  padding: var(--nav-h) max(var(--gutter), calc((100% - var(--max)) / 2)) 0;
 }
 .giant {
-  position: absolute; inset: 0 calc(var(--gutter) * -1);
+  position: absolute; inset: 0;
   display: flex; flex-direction: column; justify-content: center;
   pointer-events: none; user-select: none;
   font: 800 clamp(120px, 26vw, 420px)/.8 var(--font-display);
@@ -220,7 +187,8 @@
 .tour__device {
   position: relative; z-index: 1;
   justify-self: end;
-  width: min(58%, 820px);
+  /* cabe na largura e na altura: 175px = header + respiros + base + legenda; 1.55 = proporção do notebook */
+  width: min(58%, 820px, calc((100svh - 175px) * 1.55));
   will-change: transform;
 }
 .tour__note { margin-top: 26px; text-align: center; font-size: 12px; color: var(--muted-dark); letter-spacing: .03em; }
@@ -229,6 +197,7 @@
 .step {
   min-height: 100svh;
   display: flex; align-items: center;
+  padding-top: var(--nav-h);
   max-width: 36%;
 }
 .step--intro { max-width: 40%; }
@@ -241,7 +210,8 @@
 .step h3 { font: 700 clamp(30px, 3.2vw, 48px)/1 var(--font-display); letter-spacing: -.03em; margin-bottom: 16px; }
 .step p:not(.eyebrow):not(.lead) { font-size: var(--fs-lead); line-height: 1.45; color: var(--muted-dark); }
 
-@media (max-width: 899.98px) {
+/* Empilhado: notebook em cima, texto embaixo (mesma condição de MQ.stacked no JS) */
+@media (max-width: 599.98px), (max-width: 899.98px) and (min-height: 500px) {
   .tour__stage { align-items: start; padding-top: calc(var(--nav-h) + 28px); }
   .tour__device { justify-self: center; width: 100%; }
   .giant { justify-content: flex-start; padding-top: 18svh; font-size: 34vw; }
@@ -254,9 +224,27 @@
     -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
     box-shadow: inset 0 0 0 1px var(--line-dark);
   }
-  .step:not(.step--intro) .step__box { opacity: 1; }
-  .step .display { font-size: clamp(38px, 10vw, 56px); }
+  .step .step__box, .step:not(.step--intro) .step__box { opacity: 1; transition: none; }
+  .step .display { font-size: clamp(34px, 10vw, 56px); }
   .step p:not(.eyebrow):not(.lead) { font-size: 17px; }
+}
+@media (max-width: 599.98px) and (max-height: 700px) {
+  .tour__stage { padding-top: calc(var(--nav-h) + 16px); }
+  .tour__note { margin-top: 12px; }
+  .step, .step--intro { padding-bottom: 20px; }
+  .step__box { padding: 18px 20px; }
+  .step__box .eyebrow { margin-bottom: 12px; }
+  .step .display { font-size: clamp(28px, 8.6vw, 34px); }
+  .step .lead { margin-top: 12px; font-size: 16px; }
+}
+/* Telas baixas e largas (celular deitado, janela curta): lado a lado, texto compacto */
+@media (min-width: 600px) and (max-height: 499.98px) {
+  .step .display { font-size: clamp(28px, 4vw, 44px); }
+  .step .eyebrow, .step__num { margin-bottom: 12px; }
+  .step .lead { margin-top: 12px; }
+  .step h3 { font-size: 26px; margin-bottom: 10px; }
+  .step .lead, .step p:not(.eyebrow):not(.lead) { font-size: 16px; }
+  .tour__note { margin-top: 12px; }
 }
 
 /* ---------- 5. Bento de funcionalidades ---------- */
@@ -452,9 +440,13 @@
 /* modo pinado (desktop com movimento): o JS move a trilha */
 .segmentos.is-pinned .segmentos__viewport { overflow: visible; scroll-snap-type: none; }
 .segmentos.is-pinned .segmentos__track { will-change: transform; }
-.segmentos.is-pinned .segmentos__pin { height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: calc(var(--nav-h) + 24px) 24px; }
-.segmentos.is-pinned .segmentos__viewport { margin-top: clamp(28px, 4vh, 48px); }
-.segmentos.is-pinned .seg-card { flex-basis: auto; height: clamp(360px, calc(100svh - 380px), 640px); }
+.segmentos.is-pinned .segmentos__pin { height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-block: calc(var(--nav-h) + 24px) 32px; }
+.segmentos.is-pinned .segmentos__head { flex: none; }
+.segmentos.is-pinned .segmentos__head .display { font-size: min(var(--fs-h2), 9svh); }
+/* os cards ocupam só a altura que sobra abaixo do título */
+.segmentos.is-pinned .segmentos__viewport { flex: 0 1 min(640px, 44vw); min-height: 0; margin-top: clamp(20px, 4svh, 48px); }
+.segmentos.is-pinned .segmentos__track { height: 100%; }
+.segmentos.is-pinned .seg-card { height: 100%; aspect-ratio: auto; }
 
 @media (max-width: 767.98px) {
   .segmentos__head { flex-direction: column; align-items: flex-start; }

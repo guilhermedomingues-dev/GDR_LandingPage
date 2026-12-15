@@ -46,7 +46,7 @@
   --fs-lead:  clamp(19px, 1.7vw, 24px);
   --fs-body:  17px;
   --fs-small: 14px;
-  --fs-manifesto: clamp(28px, 4.1vw, 60px);
+  --fs-manifesto: clamp(28px, 3.5vw, 52px);
   --fs-stat:  clamp(72px, 12vw, 180px);
 
   /* Layout */
