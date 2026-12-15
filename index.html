@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GDR · Grupo Domingues Rural | O campo, em outro nível.</title>
-<meta name="description" content="GDR Gado de Corte: gestão do rebanho, pesagens, sanidade, pastagens e financeiro da fazenda, no celular e mesmo sem sinal.">
+<meta name="description" content="Grupo Domingues Rural: tecnologia para gado de corte, lavoura, leite e animais de esporte. Um app só para a fazenda inteira, com IA, no celular e mesmo sem sinal.">
 <meta name="theme-color" content="#0E1510">
 <meta property="og:title" content="GDR · O campo, em outro nível.">
-<meta property="og:description" content="Gestão de gado de corte, do brinco ao caixa.">
+<meta property="og:description" content="Gado, lavoura, leite e animais de esporte. Um app só para a fazenda inteira.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/hero-pasto-aereo-1600.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -60,6 +60,7 @@
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16"/><path d="M4 16h16"/></symbol>
     <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
     <symbol id="i-milk" viewBox="0 0 24 24"><path d="M8 2h8"/><path d="M9 2v2.79a4 4 0 0 1-.67 2.22l-.66.98A4 4 0 0 0 7 10.21V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.79a4 4 0 0 0-.67-2.22l-.66-.98A4 4 0 0 1 15 4.79V2"/><path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
     <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
   </defs>
 </svg>
@@ -74,14 +75,14 @@
       <span>GDR</span>
     </a>
     <nav class="nav__links" aria-label="Seções" id="nav-menu">
-      <a href="#sistema">Sistema</a>
-      <a href="#funcionalidades">Funcionalidades</a>
-      <a href="#segmentos">Segmentos</a>
+      <a href="#desafios">Desafios</a>
+      <a href="#app">O app</a>
+      <a href="#segmentos">Ramos</a>
       <a href="#origem">Origem</a>
       <a href="#faq">Perguntas</a>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--sm" href="#sistema">Conhecer o sistema</a>
+      <a class="btn btn--sm" href="#app">Conhecer o GDR</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -95,19 +96,19 @@
     <picture>
       <source type="image/avif" srcset="images/hero-pasto-aereo-800.avif 800w, images/hero-pasto-aereo-1600.avif 1600w, images/hero-pasto-aereo-2400.avif 2400w" sizes="100vw">
       <source type="image/webp" srcset="images/hero-pasto-aereo-800.webp 800w, images/hero-pasto-aereo-1600.webp 1600w, images/hero-pasto-aereo-2400.webp 2400w" sizes="100vw">
-      <img src="images/hero-pasto-aereo-1600.jpg" srcset="images/hero-pasto-aereo-800.jpg 800w, images/hero-pasto-aereo-1600.jpg 1600w, images/hero-pasto-aereo-2400.jpg 2400w" sizes="100vw" width="2400" height="1500" alt="Vista aérea de pasto com gado de corte espalhado pelo campo" fetchpriority="high" decoding="async">
+      <img src="images/hero-pasto-aereo-1600.jpg" srcset="images/hero-pasto-aereo-800.jpg 800w, images/hero-pasto-aereo-1600.jpg 1600w, images/hero-pasto-aereo-2400.jpg 2400w" sizes="100vw" width="2400" height="1500" alt="Vista aérea de fazenda com pasto e gado" fetchpriority="high" decoding="async">
     </picture>
   </div>
   <div class="hero__shade" aria-hidden="true"></div>
 
   <div class="hero__content container">
     <div class="hero__copy" data-hero-copy>
-      <p class="chip chip--glass" data-hero-in>GDR Gado de Corte</p>
+      <p class="chip chip--glass" data-hero-in>Grupo Domingues Rural</p>
       <h1 class="hero__title" data-hero-in><span>O campo,</span> <span>em outro nível.</span></h1>
-      <p class="hero__sub" data-hero-in>Gestão de gado de corte do brinco ao caixa. No celular, mesmo sem sinal.</p>
+      <p class="hero__sub" data-hero-in>Tecnologia para gado de corte, lavoura, leite e animais de esporte. Um app só, no celular, mesmo sem sinal.</p>
       <div class="hero__ctas" data-hero-in>
-        <a class="btn" href="#sistema">Conhecer o sistema <svg class="ic ic--arrow"><use href="#i-arrow-right"/></svg></a>
-        <a class="btn btn--glass" href="#segmentos">Ver segmentos</a>
+        <a class="btn" href="#app">Conhecer o GDR <svg class="ic ic--arrow"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn--glass" href="#segmentos">Ver os ramos</a>
       </div>
     </div>
   </div>
@@ -121,12 +122,100 @@
     <p class="eyebrow" data-reveal="self">Manifesto</p>
     <p class="manifesto__text" data-scrub-text>
       O GDR nasceu no curral, não num escritório.
-      <span class="manifesto__body">Acreditamos que tecnologia boa é aquela que some no dia a dia: <em>anota sem sinal</em>, <em>avisa antes do problema</em> e mostra, num toque, <em>quanto cada animal está rendendo.</em> Menos caderno. Mais decisão.</span>
+      <span class="manifesto__body">Agora queremos levar para todo o agro o que funciona na nossa fazenda: tecnologia que <em>anota sem sinal</em>, <em>avisa antes do problema</em> e junta <em>gado, lavoura e dinheiro num app só.</em> Menos caderno. Mais decisão.</span>
     </p>
   </div>
 </section>
 
-<!-- 4. O SISTEMA (seção cinema com mockup fixo) -->
+<!-- 4. DESAFIOS: a dor de cada campo -->
+<section class="bento-sec section" id="desafios" aria-labelledby="func-titulo">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">Os desafios do agro</p>
+      <h2 id="func-titulo" class="display">Cada campo<br>tem a sua dor.</h2>
+      <p class="lead">Quem produz sabe onde aperta. O GDR chegou para resolver.</p>
+    </div>
+
+    <div class="bento" data-reveal>
+      <article class="card card--photo b-1">
+        <picture>
+          <source type="image/avif" srcset="images/gado-nelore-close-800.avif 800w, images/gado-nelore-close-1600.avif 1600w" sizes="(min-width: 900px) 58vw, 100vw">
+          <source type="image/webp" srcset="images/gado-nelore-close-800.webp 800w, images/gado-nelore-close-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw">
+          <img src="images/gado-nelore-close-800.jpg" srcset="images/gado-nelore-close-800.jpg 800w, images/gado-nelore-close-1600.jpg 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="1600" height="1600" alt="Gado Nelore de perto, com brinco de identificação" loading="lazy" decoding="async">
+        </picture>
+        <div class="card__over">
+          <span class="card__seg">Gado de corte</span>
+          <h3>O boi que não engorda, e ninguém vê.</h3>
+          <p>Com o GDR, cada animal tem peso e ganho diário pelo brinco.</p>
+        </div>
+      </article>
+
+      <article class="card card--ink b-2">
+        <svg class="ic ic--lg"><use href="#i-wifi-off"/></svg>
+        <p class="card__big">Sem sinal<br>no campo.</p>
+        <p>Sistema que depende de internet não serve na fazenda. O GDR anota sem sinal e sobe tudo quando ele volta.</p>
+      </article>
+
+      <article class="card card--sage b-3">
+        <svg class="ic ic--lg"><use href="#i-milk"/></svg>
+        <span class="card__seg">Leite</span>
+        <h3>Quanto custa o seu litro?</h3>
+        <p>Produção por vaca e custo do litro, todo dia.</p>
+      </article>
+
+      <article class="card card--field b-4">
+        <svg class="ic ic--lg"><use href="#i-trophy"/></svg>
+        <span class="card__seg">Animais de esporte</span>
+        <h3>Animal de valor, histórico perdido.</h3>
+        <p>Genealogia, treinos, provas e saúde numa ficha só.</p>
+      </article>
+
+      <article class="card card--photo b-5">
+        <picture>
+          <source type="image/avif" srcset="images/segmento-graos-800.avif 800w, images/segmento-graos-1600.avif 1600w" sizes="(min-width: 900px) 33vw, 100vw">
+          <source type="image/webp" srcset="images/segmento-graos-800.webp 800w, images/segmento-graos-1600.webp 1600w" sizes="(min-width: 900px) 33vw, 100vw">
+          <img src="images/segmento-graos-800.jpg" srcset="images/segmento-graos-800.jpg 800w, images/segmento-graos-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 100vw" width="1600" height="2000" alt="Lavoura de grãos vista de cima" loading="lazy" decoding="async">
+        </picture>
+        <div class="card__over">
+          <span class="card__seg">Lavoura</span>
+          <h3>Custo por hectare no escuro.</h3>
+          <p>Do insumo à colheita, talhão por talhão.</p>
+        </div>
+      </article>
+
+      <article class="card card--line b-6">
+        <svg class="ic ic--lg"><use href="#i-users"/></svg>
+        <h3>Caderno some. Planilha mistura.</h3>
+        <p>Tudo num lugar só, sem perder nem misturar dados. O peão usa sem complicação.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. APP ÚNICO COM IA -->
+<section class="hub section" id="app" aria-labelledby="hub-titulo">
+  <div class="container hub__grid">
+    <div class="hub__text" data-reveal>
+      <p class="eyebrow">Um app só</p>
+      <h2 id="hub-titulo" class="display">A fazenda inteira.<br>Num app só.</h2>
+      <p class="lead">Gado, lavoura, leite e cavalos no mesmo lugar. Tem mais de uma atividade? Continua no mesmo app, sem baixar outro.</p>
+      <p class="hub__ai"><svg class="ic"><use href="#i-sparkle"/></svg>E com IA: pergunte do seu jeito e veja a fazenda resumida em segundos.</p>
+      <ul class="hub__ramos" aria-label="Ramos do GDR">
+        <li>GDR Gado de Corte</li><li>GDR Safra</li><li>GDR Leite</li><li>GDR Elite</li>
+      </ul>
+    </div>
+    <figure class="hub__chat" data-reveal="self" role="img" aria-label="Exemplo de conversa com a IA do GDR, com dados ilustrativos">
+      <div class="chat__head"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><span>Fazenda Boa Vista</span></div>
+      <p class="chat__msg chat__msg--me">Como está meu gado de corte?</p>
+      <p class="chat__msg">412 cabeças ganhando <b>0,82 kg por dia</b>, acima da meta. O Pasto 8 passou do ponto: mude o Lote 5 hoje. O sal mineral acaba em 6 dias.</p>
+      <p class="chat__msg chat__msg--me">E a lavoura?</p>
+      <p class="chat__msg">Talhão 3 com custo <b>8% acima</b> do previsto. Vale rever a adubação antes do próximo plantio.</p>
+      <figcaption>Ilustração · dados de exemplo</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 6. PRIMEIRO RAMO: GDR GADO DE CORTE (seção cinema com mockup fixo) -->
 <section class="sistema theme-night" id="sistema" aria-labelledby="sistema-titulo" data-tour>
   <div class="tour__stage" aria-hidden="false">
     <div class="giant" aria-hidden="true" data-giant>
@@ -298,9 +387,9 @@
   <div class="tour__steps container">
     <div class="step step--intro" data-step="intro">
       <div class="step__box">
-      <p class="eyebrow">O sistema</p>
-      <h2 id="sistema-titulo" class="display">A fazenda inteira.<br>Numa tela só.</h2>
-      <p class="lead">Do curral ao escritório, tudo conversa: cada animal, cada pasto, cada real.</p>
+      <p class="eyebrow">Primeiro ramo · GDR Gado de Corte</p>
+      <h2 id="sistema-titulo" class="display">Começamos<br>pelo boi.</h2>
+      <p class="lead">É o que vivemos todo dia na fazenda da família. Cada animal, cada pasto, cada real.</p>
     </div>
     </div>
     <article class="step" data-step="rebanho">
@@ -338,67 +427,6 @@
       <p>O que entra e o que sai, por mês e por lote. Saiba onde a fazenda ganha dinheiro.</p>
     </div>
     </article>
-  </div>
-</section>
-
-<!-- 5. BENTO DE FUNCIONALIDADES -->
-<section class="bento-sec section" id="funcionalidades" aria-labelledby="func-titulo">
-  <div class="container">
-    <div class="sec-head" data-reveal>
-      <p class="eyebrow">Funcionalidades</p>
-      <h2 id="func-titulo" class="display">Simples para o peão.<br>Completo para você.</h2>
-    </div>
-
-    <div class="bento" data-reveal>
-      <article class="card card--photo b-1">
-        <picture>
-          <source type="image/avif" srcset="images/gado-nelore-close-800.avif 800w, images/gado-nelore-close-1600.avif 1600w" sizes="(min-width: 900px) 58vw, 100vw">
-          <source type="image/webp" srcset="images/gado-nelore-close-800.webp 800w, images/gado-nelore-close-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw">
-          <img src="images/gado-nelore-close-800.jpg" srcset="images/gado-nelore-close-800.jpg 800w, images/gado-nelore-close-1600.jpg 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="1600" height="1600" alt="Gado Nelore de perto, com brinco de identificação" loading="lazy" decoding="async">
-        </picture>
-        <div class="card__over">
-          <svg class="ic ic--lg"><use href="#i-tag"/></svg>
-          <h3>Cada animal, pelo brinco.</h3>
-          <p>Peso, vacina, lote e origem num só lugar.</p>
-        </div>
-      </article>
-
-      <article class="card card--ink b-2">
-        <svg class="ic ic--lg"><use href="#i-wifi-off"/></svg>
-        <p class="card__big">Sem sinal?<br>Sem problema.</p>
-        <p>Anota no meio do pasto. Quando o sinal volta, tudo sobe sozinho.</p>
-      </article>
-
-      <article class="card card--sage b-3">
-        <svg class="ic ic--lg"><use href="#i-scale"/></svg>
-        <h3>GMD sem conta na mão.</h3>
-        <p>Pesou, o ganho diário aparece.</p>
-      </article>
-
-      <article class="card card--field b-4">
-        <svg class="ic ic--lg"><use href="#i-bell"/></svg>
-        <h3>Avisa antes.</h3>
-        <p>Vacina vencendo, sal no fim, pasto cansado.</p>
-      </article>
-
-      <article class="card card--photo b-5">
-        <picture>
-          <source type="image/avif" srcset="images/pasto-rodizio-aereo-800.avif 800w, images/pasto-rodizio-aereo-1600.avif 1600w" sizes="(min-width: 900px) 33vw, 100vw">
-          <source type="image/webp" srcset="images/pasto-rodizio-aereo-800.webp 800w, images/pasto-rodizio-aereo-1600.webp 1600w" sizes="(min-width: 900px) 33vw, 100vw">
-          <img src="images/pasto-rodizio-aereo-800.jpg" srcset="images/pasto-rodizio-aereo-800.jpg 800w, images/pasto-rodizio-aereo-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 100vw" width="1600" height="1200" alt="Vista aérea de piquetes de pastagem em rodízio" loading="lazy" decoding="async">
-        </picture>
-        <div class="card__over">
-          <svg class="ic ic--lg"><use href="#i-fence"/></svg>
-          <h3>Rodízio na hora certa.</h3>
-        </div>
-      </article>
-
-      <article class="card card--line b-6">
-        <svg class="ic ic--lg"><use href="#i-users"/></svg>
-        <h3>Cada um vê o que precisa.</h3>
-        <p>Peão, gerente e dono com acessos separados.</p>
-      </article>
-    </div>
   </div>
 </section>
 
@@ -469,18 +497,18 @@
   </div>
 </section>
 
-<!-- 6. SEGMENTOS (carrossel horizontal pinado) -->
+<!-- 7. RAMOS (carrossel horizontal pinado) -->
 <section class="segmentos" id="segmentos" aria-labelledby="seg-titulo" data-segments>
   <div class="segmentos__pin">
     <div class="container segmentos__head">
       <div data-reveal>
-        <p class="eyebrow">Segmentos</p>
-        <h2 id="seg-titulo" class="display">Um sistema<br>para cada campo.</h2>
+        <p class="eyebrow">Ramos do GDR</p>
+        <h2 id="seg-titulo" class="display">Um ramo<br>para cada campo.</h2>
       </div>
       <div class="segmentos__nav">
         <span class="counter" data-seg-counter aria-live="polite"><b>01</b> / 04</span>
-        <button class="round-btn" type="button" data-seg-prev aria-label="Segmento anterior"><svg class="ic"><use href="#i-arrow-left"/></svg></button>
-        <button class="round-btn" type="button" data-seg-next aria-label="Próximo segmento"><svg class="ic"><use href="#i-arrow-right"/></svg></button>
+        <button class="round-btn" type="button" data-seg-prev aria-label="Ramo anterior"><svg class="ic"><use href="#i-arrow-left"/></svg></button>
+        <button class="round-btn" type="button" data-seg-next aria-label="Próximo ramo"><svg class="ic"><use href="#i-arrow-right"/></svg></button>
       </div>
     </div>
 
@@ -495,7 +523,7 @@
           <div class="seg-card__body">
             <div class="seg-card__top"><span class="seg-card__num">01</span><span class="chip chip--live">Disponível</span></div>
             <svg class="ic ic--lg"><use href="#i-tag"/></svg>
-            <h3>Gado de corte</h3>
+            <h3>GDR Gado de Corte</h3>
             <p>Rebanho, pesagens, sanidade, pastagens e financeiro.</p>
           </div>
         </li>
@@ -508,8 +536,8 @@
           <div class="seg-card__body">
             <div class="seg-card__top"><span class="seg-card__num">02</span><span class="chip chip--soon">Em breve</span></div>
             <svg class="ic ic--lg"><use href="#i-sprout"/></svg>
-            <h3>Soja, milho e cana</h3>
-            <p>Talhões, safra, insumos e custo por hectare.</p>
+            <h3>GDR Safra</h3>
+            <p>Soja, milho e cana: talhões, insumos, agricultura de precisão e custo por hectare.</p>
           </div>
         </li>
         <li class="seg-card">
@@ -521,8 +549,8 @@
           <div class="seg-card__body">
             <div class="seg-card__top"><span class="seg-card__num">03</span><span class="chip chip--soon">Em breve</span></div>
             <svg class="ic ic--lg"><use href="#i-milk"/></svg>
-            <h3>Gado leiteiro</h3>
-            <p>Produção por vaca, reprodução e custo por litro.</p>
+            <h3>GDR Leite</h3>
+            <p>Produção por vaca, reprodução, saúde e custo por litro.</p>
           </div>
         </li>
         <li class="seg-card">
@@ -534,8 +562,8 @@
           <div class="seg-card__body">
             <div class="seg-card__top"><span class="seg-card__num">04</span><span class="chip chip--soon">Em breve</span></div>
             <svg class="ic ic--lg"><use href="#i-trophy"/></svg>
-            <h3>Animais de esporte</h3>
-            <p>Ficha, genealogia, treinos, provas e saúde.</p>
+            <h3>GDR Elite</h3>
+            <p>Cavalos e animais de esporte: ficha, genealogia, treinos, provas e saúde.</p>
           </div>
         </li>
       </ul>
@@ -543,7 +571,7 @@
   </div>
 </section>
 
-<!-- 7. NÚMEROS -->
+<!-- 8. NÚMEROS -->
 <section class="numeros section theme-night" aria-labelledby="num-titulo">
   <div class="container">
     <div class="sec-head sec-head--center" data-reveal>
@@ -551,7 +579,7 @@
       <h2 id="num-titulo" class="display">Pensado para o campo de verdade.</h2>
     </div>
     <dl class="stats">
-      <div class="stat" data-stat><dt>módulos para a pecuária de corte</dt><dd><span data-count="5">5</span></dd></div>
+      <div class="stat" data-stat><dt>ramos para o agro</dt><dd><span data-count="4">4</span></dd></div>
       <div class="stat" data-stat><dt>barras de sinal para registrar no pasto</dt><dd><span data-count="0" data-from="4">0</span></dd></div>
       <div class="stat" data-stat><dt>app para a fazenda inteira</dt><dd><span data-count="1">1</span></dd></div>
       <div class="stat" data-stat><dt>fazendas usando o GDR</dt><dd><span class="todo">{{PREENCHER}}</span></dd></div>
@@ -559,7 +587,7 @@
   </div>
 </section>
 
-<!-- 8. ORIGEM -->
+<!-- 9. ORIGEM -->
 <section class="origem section" id="origem" aria-labelledby="origem-titulo">
   <div class="container origem__grid">
     <figure class="origem__photo" data-reveal="self">
@@ -573,13 +601,13 @@
       <p class="eyebrow">Origem</p>
       <h2 id="origem-titulo" class="display">Feito por quem vive a fazenda.</h2>
       <p class="lead">O GDR nasceu na fazenda da família Domingues. Antes de virar software, cada ideia foi caderno, planilha e conversa no curral.</p>
-      <p>A fazenda é o nosso laboratório: toda tela é testada lá, com o rebanho de verdade, antes de chegar até você.</p>
-      <p class="origem__sign">Gui · agrônomo</p>
+      <p>A fazenda é o nosso laboratório: toda tela é testada lá antes de chegar até você. Começamos pelo gado de corte e seguimos para a lavoura, o leite e os animais de esporte.</p>
+      <p class="origem__sign">Gui · fundador do GDR</p>
     </div>
   </div>
 </section>
 
-<!-- 9. FAQ -->
+<!-- 10. FAQ -->
 <section class="faq section" id="faq" aria-labelledby="faq-titulo">
   <div class="container faq__grid">
     <div class="faq__head" data-reveal>
@@ -588,6 +616,18 @@
       <p>Não achou a sua? <a class="link" href="https://wa.me/5531981165880">Chama no WhatsApp.</a></p>
     </div>
     <div class="faq__list" data-reveal>
+      <details class="acc">
+        <summary>O GDR é só para gado?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <div class="acc__body"><p>Não. O GDR é um grupo com um ramo para cada campo: gado de corte, lavoura, leite e animais de esporte. O gado de corte vem primeiro e os outros chegam em seguida.</p></div>
+      </details>
+      <details class="acc">
+        <summary>Preciso de um app para cada atividade?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <div class="acc__body"><p>Não. É um app só. Se você tem gado e lavoura, vê tudo no mesmo lugar.</p></div>
+      </details>
+      <details class="acc">
+        <summary>O que a IA faz?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <div class="acc__body"><p>Você pergunta do seu jeito, como “como está meu gado?”, e ela responde com os números da sua fazenda e o que precisa de atenção.</p></div>
+      </details>
       <details class="acc">
         <summary>Funciona sem internet?<svg class="ic"><use href="#i-plus"/></svg></summary>
         <div class="acc__body"><p>Sim. Você registra tudo no pasto, sem sinal. Quando o celular pega internet, os dados sobem sozinhos.</p></div>
@@ -605,10 +645,6 @@
         <div class="acc__body"><p>{{PREENCHER}}</p></div>
       </details>
       <details class="acc">
-        <summary>Quando chegam soja, leite e animais de esporte?<svg class="ic"><use href="#i-plus"/></svg></summary>
-        <div class="acc__body"><p>Gado de corte vem primeiro. Os outros segmentos estão no roadmap e chegam em seguida.</p></div>
-      </details>
-      <details class="acc">
         <summary>Como eu começo?<svg class="ic"><use href="#i-plus"/></svg></summary>
         <div class="acc__body"><p>Fale com a gente no WhatsApp. A gente entende a sua fazenda e mostra o sistema funcionando.</p></div>
       </details>
@@ -616,7 +652,7 @@
   </div>
 </section>
 
-<!-- 10. CTA FINAL -->
+<!-- 11. CTA FINAL -->
 <section class="cta theme-night" aria-labelledby="cta-titulo">
   <div class="cta__media" data-media data-media-scrub>
     <picture>
@@ -637,7 +673,7 @@
 
 </main>
 
-<!-- 11. FOOTER -->
+<!-- 12. FOOTER -->
 <footer class="footer theme-night" data-footer>
   <div class="container footer__cols">
     <div class="footer__brand">
@@ -646,11 +682,11 @@
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
-      <a href="#sistema">Sistema</a><a href="#funcionalidades">Funcionalidades</a><a href="#segmentos">Segmentos</a><a href="#origem">Origem</a><a href="#faq">Perguntas</a>
+      <a href="#desafios">Desafios</a><a href="#app">O app</a><a href="#segmentos">Ramos</a><a href="#origem">Origem</a><a href="#faq">Perguntas</a>
     </nav>
     <div>
-      <h2>Segmentos</h2>
-      <p>Gado de corte</p><p>Soja, milho e cana</p><p>Gado leiteiro</p><p>Animais de esporte</p>
+      <h2>Ramos</h2>
+      <p>GDR Gado de Corte</p><p>GDR Safra</p><p>GDR Leite</p><p>GDR Elite</p>
     </div>
     <div>
       <h2>Contato</h2>
