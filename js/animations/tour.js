@@ -12,7 +12,7 @@ export function tourScreens(section) {
   const navItems = $$('[data-nav-screen]', section);
 
   const show = (step) => {
-    const name = step === 'intro' ? 'rebanho' : step;
+    const name = step === 'intro' ? screens[0].dataset.screen : step;
     screens.forEach((s) => s.classList.toggle('is-active', s.dataset.screen === name));
     navItems.forEach((n) => n.classList.toggle('is-active', n.dataset.navScreen === name));
     steps.forEach((s) => s.classList.toggle('is-active', s.dataset.step === step));

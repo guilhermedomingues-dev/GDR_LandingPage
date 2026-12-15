@@ -9,7 +9,11 @@ html {
   -webkit-text-size-adjust: 100%;
   scroll-padding-top: calc(var(--nav-h) + 8px);
 }
-html:not(.lenis) { scroll-behavior: smooth; }
+/* Só sem animações: com elas quem suaviza é o Lenis, e o smooth do CSS faz o
+   ScrollTrigger calcular posições erradas ao recalcular no meio da página */
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.lenis):not(.anim) { scroll-behavior: smooth; }
+}
 
 body {
   background: var(--paper);
@@ -162,12 +166,6 @@ p { text-wrap: pretty; }
   display: inline-flex; align-items: center; gap: 8px;
   padding: 7px 14px; border-radius: var(--r-pill);
   font-size: 13px; font-weight: 500; letter-spacing: .01em;
-}
-.chip--glass {
-  color: #fff;
-  background: rgba(255, 255, 255, .12);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22);
-  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
 }
 .chip--live { background: var(--field-deep); color: #fff; }
 .chip--live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #BFF0A3; }

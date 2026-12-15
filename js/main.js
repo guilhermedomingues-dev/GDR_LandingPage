@@ -5,7 +5,7 @@
  * breakpoint ou de preferência de movimento, os ScrollTriggers são desfeitos
  * e recriados sem vazar.
  */
-import { gsap, ScrollTrigger, MQ, $ } from './animations/core.js';
+import { gsap, ScrollTrigger, MQ, $, $$ } from './animations/core.js';
 import { initSmooth } from './animations/smooth.js';
 import { reveal } from './animations/reveal.js';
 import { scrubText } from './animations/scrubText.js';
@@ -18,6 +18,7 @@ import { footerReveal } from './animations/footer.js';
 import { initNav } from './ui/nav.js';
 import { initAccordion } from './ui/accordion.js';
 import { initGallery } from './ui/gallery.js';
+import { initRamos } from './ui/ramos.js';
 import { initMockupScale } from './ui/mockup.js';
 
 const html = document.documentElement;
@@ -26,7 +27,12 @@ const html = document.documentElement;
 initNav();
 initAccordion();
 initMockupScale();
-initGallery($('[data-gallery]'));
+const galerias = new Map($$('[data-gallery]').map((el) => [el, initGallery(el)]));
+initRamos($('[data-ramo-seletor]'), (bloco) => {
+  galerias.get($('[data-gallery]', bloco))?.reset();
+  window.__lenis?.resize();
+  ScrollTrigger?.refresh();
+});
 
 if (!gsap || !ScrollTrigger) {
   // Sem GSAP: mostra tudo estático
@@ -36,7 +42,7 @@ if (!gsap || !ScrollTrigger) {
   const segments = initSegments($('[data-segments]'));
 
   // A troca de telas do mockup vale em qualquer modo
-  tourScreens($('[data-tour]'));
+  $$('[data-tour]').forEach(tourScreens);
 
   gsap.matchMedia().add(MQ, (ctx) => {
     const { desktop, pinnable, stacked, reduce } = ctx.conditions;
@@ -52,7 +58,7 @@ if (!gsap || !ScrollTrigger) {
     // Ordem de cima para baixo: pins antes dos gatilhos que ficam abaixo deles
     hero($('[data-hero]'), { desktop });
     scrubText();
-    tourParallax($('[data-tour]'), { desktop, stacked });
+    $$('[data-tour]').forEach((el) => tourParallax(el, { desktop, stacked }));
     const unpin = pinnable ? segments.pin() : null;
     reveal();
     mediaFromBlack();

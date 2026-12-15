@@ -164,3 +164,13 @@ em.down { color: var(--earth); }
 .bars i + i { background: #D8B48E; }
 .bars span { grid-column: span 2; text-align: center; font-size: 11px; color: #98A298; }
 .kpis--after { margin: 14px 0 0; }
+
+/* Genealogia (GDR Elite) */
+.ped { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; height: 400px; align-items: center; }
+.ped__col { display: grid; gap: 14px; height: 100%; align-items: center; }
+.ped div:not(.ped__col) { display: grid; gap: 4px; padding: 16px 18px; border-radius: 16px; background: #fff; box-shadow: inset 0 0 0 1px rgba(31,58,36,.08); }
+.ped b { font: 700 18px/1.1 var(--font-display); letter-spacing: -.02em; }
+.ped span { font-size: 12px; color: #7A857B; }
+.ped div.ped__me { background: var(--ink); color: #fff; padding: 28px 22px; }
+.ped .ped__me b { font-size: 24px; }
+.ped .ped__me span { color: #B9C7B5; }

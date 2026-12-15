@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GDR · Grupo Domingues Rural | O campo, em outro nível.</title>
-<meta name="description" content="Grupo Domingues Rural: tecnologia para gado de corte, lavoura, leite e animais de esporte. Um app só para a fazenda inteira, com IA, no celular e mesmo sem sinal.">
+<meta name="description" content="Grupo Domingues Rural: tecnologia para o campo, no celular e mesmo sem sinal. Começamos pelo gado de corte. Lavoura, leite e animais de elite chegam em breve.">
 <meta name="theme-color" content="#0E1510">
 <meta property="og:title" content="GDR · O campo, em outro nível.">
-<meta property="og:description" content="Gado, lavoura, leite e animais de esporte. Um app só para a fazenda inteira.">
+<meta property="og:description" content="Tecnologia para o campo, no celular e mesmo sem sinal. Começamos pelo gado de corte. Lavoura, leite e animais de elite chegam em breve.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/hero-pasto-aereo-1600.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -60,6 +60,12 @@
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16"/><path d="M4 16h16"/></symbol>
     <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
     <symbol id="i-milk" viewBox="0 0 24 24"><path d="M8 2h8"/><path d="M9 2v2.79a4 4 0 0 1-.67 2.22l-.66.98A4 4 0 0 0 7 10.21V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.79a4 4 0 0 0-.67-2.22l-.66-.98A4 4 0 0 1 15 4.79V2"/><path d="M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15"/><path d="M15 6v15"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5"/><path d="M12 12v9"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7-7.1l.8.8.8-.8a5 5 0 0 1 7 7.1z"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4"/><path d="M6 16v-4h12v4"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="7"/><path d="M12 14V10"/><path d="M10 3h4"/></symbol>
     <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
     <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
   </defs>
@@ -82,7 +88,7 @@
       <a href="#faq">Perguntas</a>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--sm" href="#app">Conhecer o GDR</a>
+      <a class="btn btn--sm" href="#segmentos">Conhecer o GDR</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -103,12 +109,11 @@
 
   <div class="hero__content container">
     <div class="hero__copy" data-hero-copy>
-      <p class="chip chip--glass" data-hero-in>Grupo Domingues Rural</p>
       <h1 class="hero__title" data-hero-in><span>O campo,</span> <span>em outro nível.</span></h1>
-      <p class="hero__sub" data-hero-in>Tecnologia para gado de corte, lavoura, leite e animais de esporte. Um app só, no celular, mesmo sem sinal.</p>
+      <p class="hero__sub" data-hero-in>Tecnologia para o campo, no celular e mesmo sem sinal. Começamos pelo gado de corte. Lavoura, leite e animais de elite vêm aí.</p>
       <div class="hero__ctas" data-hero-in>
-        <a class="btn" href="#app">Conhecer o GDR <svg class="ic ic--arrow"><use href="#i-arrow-right"/></svg></a>
-        <a class="btn btn--glass" href="#segmentos">Ver os ramos</a>
+        <a class="btn" href="#segmentos">Conhecer o GDR <svg class="ic ic--arrow"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn--glass" href="#desafios">Ver os desafios</a>
       </div>
     </div>
   </div>
@@ -122,7 +127,7 @@
     <p class="eyebrow" data-reveal="self">Manifesto</p>
     <p class="manifesto__text" data-scrub-text>
       O GDR nasceu no curral, não num escritório.
-      <span class="manifesto__body">Agora queremos levar para todo o agro o que funciona na nossa fazenda: tecnologia que <em>anota sem sinal</em>, <em>avisa antes do problema</em> e junta <em>gado, lavoura e dinheiro num app só.</em> Menos caderno. Mais decisão.</span>
+      <span class="manifesto__body">Agora queremos levar para todo o agro o que funciona na nossa fazenda: tecnologia que <em>anota sem sinal</em>, <em>avisa antes do problema</em> e mostra <em>para onde vai o dinheiro.</em> Menos caderno. Mais decisão.</span>
     </p>
   </div>
 </section>
@@ -145,8 +150,8 @@
         </picture>
         <div class="card__over">
           <span class="card__seg">Gado de corte</span>
-          <h3>O boi que não engorda, e ninguém vê.</h3>
-          <p>Com o GDR, cada animal tem peso e ganho diário pelo brinco.</p>
+          <h3>Tem boi comendo o seu lucro.</h3>
+          <p>Pelo brinco, você descobre quem engorda e quem só dá despesa.</p>
         </div>
       </article>
 
@@ -158,14 +163,14 @@
 
       <article class="card card--sage b-3">
         <svg class="ic ic--lg"><use href="#i-milk"/></svg>
-        <span class="card__seg">Leite</span>
+        <span class="card__seg">Leite · Em breve</span>
         <h3>Quanto custa o seu litro?</h3>
         <p>Produção por vaca e custo do litro, todo dia.</p>
       </article>
 
       <article class="card card--field b-4">
         <svg class="ic ic--lg"><use href="#i-trophy"/></svg>
-        <span class="card__seg">Animais de esporte</span>
+        <span class="card__seg">Animais de elite · Em breve</span>
         <h3>Animal de valor, histórico perdido.</h3>
         <p>Genealogia, treinos, provas e saúde numa ficha só.</p>
       </article>
@@ -177,9 +182,9 @@
           <img src="images/segmento-graos-800.jpg" srcset="images/segmento-graos-800.jpg 800w, images/segmento-graos-1600.jpg 1600w" sizes="(min-width: 900px) 33vw, 100vw" width="1600" height="2000" alt="Lavoura de grãos vista de cima" loading="lazy" decoding="async">
         </picture>
         <div class="card__over">
-          <span class="card__seg">Lavoura</span>
-          <h3>Custo por hectare no escuro.</h3>
-          <p>Do insumo à colheita, talhão por talhão.</p>
+          <span class="card__seg">Lavoura · Em breve</span>
+          <h3>Um talhão paga a conta do outro.</h3>
+          <p>Do insumo à colheita, saiba qual deles dá lucro de verdade.</p>
         </div>
       </article>
 
@@ -196,13 +201,17 @@
 <section class="hub section" id="app" aria-labelledby="hub-titulo">
   <div class="container hub__grid">
     <div class="hub__text" data-reveal>
-      <p class="eyebrow">Um app só</p>
+      <p class="eyebrow">Em breve · Um app só</p>
       <h2 id="hub-titulo" class="display">A fazenda inteira.<br>Num app só.</h2>
-      <p class="lead">Gado, lavoura, leite e cavalos no mesmo lugar. Tem mais de uma atividade? Continua no mesmo app, sem baixar outro.</p>
-      <p class="hub__ai"><svg class="ic"><use href="#i-sparkle"/></svg>E com IA: pergunte do seu jeito e veja a fazenda resumida em segundos.</p>
-      <ul class="hub__ramos" aria-label="Ramos do GDR">
-        <li>GDR Gado de Corte</li><li>GDR Safra</li><li>GDR Leite</li><li>GDR Elite</li>
-      </ul>
+      <p class="lead">Gado, lavoura, leite e cavalos vão ficar no mesmo lugar. Quem tem mais de uma atividade vai usar o mesmo app, sem baixar outro.</p>
+      <p class="hub__ai"><svg class="ic"><use href="#i-sparkle"/></svg>E com IA: você vai perguntar do seu jeito e ver a fazenda resumida em segundos.</p>
+      <fieldset class="hub__ramos" data-ramo-seletor>
+        <legend>Escolha um ramo e veja como é por dentro:</legend>
+        <label><input type="radio" name="ramo" value="corte" checked><span>GDR Gado de Corte</span></label>
+        <label><input type="radio" name="ramo" value="safra"><span>GDR Safra</span></label>
+        <label><input type="radio" name="ramo" value="leite"><span>GDR Leite</span></label>
+        <label><input type="radio" name="ramo" value="elite"><span>GDR Elite</span></label>
+      </fieldset>
     </div>
     <figure class="hub__chat" data-reveal="self" role="img" aria-label="Exemplo de conversa com a IA do GDR, com dados ilustrativos">
       <div class="chat__head"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><span>Fazenda Boa Vista</span></div>
@@ -210,12 +219,16 @@
       <p class="chat__msg">412 cabeças ganhando <b>0,82 kg por dia</b>, acima da meta. O Pasto 8 passou do ponto: mude o Lote 5 hoje. O sal mineral acaba em 6 dias.</p>
       <p class="chat__msg chat__msg--me">E a lavoura?</p>
       <p class="chat__msg">Talhão 3 com custo <b>8% acima</b> do previsto. Vale rever a adubação antes do próximo plantio.</p>
-      <figcaption>Ilustração · dados de exemplo</figcaption>
+      <figcaption>Em breve · conversa e dados de exemplo</figcaption>
     </figure>
   </div>
 </section>
 
-<!-- 6. PRIMEIRO RAMO: GDR GADO DE CORTE (seção cinema com mockup fixo) -->
+<!-- 6. OS APPS DE CADA RAMO: o seletor da seção 5 mostra um bloco [data-ramo] por vez.
+     Cada bloco tem o tour com o notebook e a galeria "Um dia...". Mantenha 5 etapas em todos. -->
+
+<!-- RAMO: GDR GADO DE CORTE (padrão) -->
+<div data-ramo="corte">
 <section class="sistema theme-night" id="sistema" aria-labelledby="sistema-titulo" data-tour>
   <div class="tour__stage" aria-hidden="false">
     <div class="giant" aria-hidden="true" data-giant>
@@ -496,6 +509,855 @@
     </div>
   </div>
 </section>
+</div>
+
+<!-- RAMO: GDR SAFRA (em breve) -->
+<div data-ramo="safra" hidden>
+<section class="sistema theme-night" aria-labelledby="safra-titulo" data-tour>
+  <div class="tour__stage">
+    <div class="giant" aria-hidden="true" data-giant>
+      <span data-giant-row="1">SAFRA</span>
+      <span data-giant-row="2">GDR</span>
+    </div>
+    <div class="tour__device" data-tour-device>
+      <div class="device" role="img" aria-label="Tela ilustrativa do GDR Safra, com dados de exemplo">
+        <div class="device__lid">
+          <div class="device__screen" data-scale-box>
+            <div class="app" aria-hidden="true">
+              <aside class="app__side">
+                <div class="app__brand"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><small>Safra</small></div>
+                <ul class="app__nav">
+                  <li data-nav-screen="talhoes" class="is-active"><svg class="ic"><use href="#i-sprout"/></svg>Talhões</li>
+                  <li data-nav-screen="colheita"><svg class="ic"><use href="#i-map"/></svg>Colheita</li>
+                  <li data-nav-screen="insumos"><svg class="ic"><use href="#i-box"/></svg>Insumos</li>
+                  <li data-nav-screen="aplicacoes"><svg class="ic"><use href="#i-calendar"/></svg>Aplicações</li>
+                  <li data-nav-screen="custos"><svg class="ic"><use href="#i-wallet"/></svg>Custos</li>
+                </ul>
+                <div class="app__sync"><i></i>Tudo salvo</div>
+              </aside>
+              <div class="app__main">
+                <div class="app__top">
+                  <div><b>Fazenda Boa Vista</b><span>Dados ilustrativos</span></div>
+                  <div class="app__search">Buscar talhão, insumo…</div>
+                  <div class="app__avatar">GD</div>
+                </div>
+
+                <!-- Tela: Talhões -->
+                <div class="app__screen is-active" data-screen="talhoes">
+                  <h4>Talhões</h4>
+                  <div class="kpis">
+                    <div class="kpi"><span>Área plantada</span><b>640 ha</b><em>em 12 talhões</em></div>
+                    <div class="kpi"><span>Soja</span><b>380 ha</b><em>7 talhões</em></div>
+                    <div class="kpi"><span>Rendimento médio</span><b>62 sc/ha</b><em class="up">+4 que na safra passada</em></div>
+                    <div class="kpi"><span>Custo médio</span><b>R$ 4.850</b><em>por hectare</em></div>
+                  </div>
+                  <div class="app__grid2">
+                    <div class="panel">
+                      <div class="panel__head"><b>Lavoura</b><span>Safra de verão</span></div>
+                      <table class="tbl">
+                        <thead><tr><th>Talhão</th><th>Cultura</th><th>Área</th><th>Fase</th><th>Situação</th></tr></thead>
+                        <tbody>
+                          <tr><td>T1</td><td>Soja</td><td>58 ha</td><td>Enchendo grão</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>T2</td><td>Soja</td><td>46 ha</td><td>Enchendo grão</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>T3</td><td>Soja</td><td>62 ha</td><td>Florada</td><td><span class="tagx warn">Olhar praga</span></td></tr>
+                          <tr><td>T4</td><td>Milho</td><td>70 ha</td><td>Pendoando</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>T5</td><td>Soja</td><td>51 ha</td><td>Madura</td><td><span class="tagx sell">Colher</span></td></tr>
+                          <tr><td>T6</td><td>Cana</td><td>80 ha</td><td>Crescendo</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>T7</td><td>Milho</td><td>64 ha</td><td>Crescendo</td><td><span class="tagx warn">Adubar</span></td></tr>
+                          <tr><td>T8</td><td>Soja</td><td>55 ha</td><td>Madura</td><td><span class="tagx sell">Colher</span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div class="panel">
+                      <div class="panel__head"><b>Culturas</b><span>640 ha</span></div>
+                      <div class="cats">
+                        <div><span>Soja</span><i style="--w:59%"></i><b>380</b></div>
+                        <div><span>Milho</span><i style="--w:28%"></i><b>180</b></div>
+                        <div><span>Cana</span><i style="--w:13%"></i><b>80</b></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tela: Colheita -->
+                <div class="app__screen" data-screen="colheita">
+                  <h4>Plantio e colheita</h4>
+                  <div class="paddocks">
+                    <div class="pd on"><b>T1</b><span>64 sc/ha</span></div>
+                    <div class="pd rest"><b>T2</b><span>Faltam 12 dias</span></div>
+                    <div class="pd rest"><b>T3</b><span>Faltam 30 dias</span></div>
+                    <div class="pd on"><b>T4</b><span>118 sc/ha</span></div>
+                    <div class="pd ready"><b>T5</b><span>No ponto</span></div>
+                    <div class="pd rest"><b>T6</b><span>Faltam 90 dias</span></div>
+                    <div class="pd rest"><b>T7</b><span>Faltam 45 dias</span></div>
+                    <div class="pd ready warn"><b>T8</b><span>Passando</span></div>
+                    <div class="pd on"><b>T9</b><span>61 sc/ha</span></div>
+                    <div class="pd rest"><b>T10</b><span>Faltam 20 dias</span></div>
+                    <div class="pd ready"><b>T11</b><span>No ponto</span></div>
+                    <div class="pd on"><b>T12</b><span>59 sc/ha</span></div>
+                  </div>
+                  <div class="legend"><span><i class="on"></i>Colhido</span><span><i class="rest"></i>Crescendo</span><span><i class="ready"></i>Pronto para colher</span><span class="alert">T8 está passando do ponto: colher primeiro</span></div>
+                </div>
+
+                <!-- Tela: Insumos -->
+                <div class="app__screen" data-screen="insumos">
+                  <h4>Insumos no galpão</h4>
+                  <div class="kpis kpis--3">
+                    <div class="kpi"><span>Valor no galpão</span><b>R$ 214 mil</b><em>em 18 produtos</em></div>
+                    <div class="kpi"><span>Usado na safra</span><b>R$ 1,9 mi</b><em>em 12 talhões</em></div>
+                    <div class="kpi"><span>Para comprar</span><b>3 produtos</b><em class="down">acabam em 10 dias</em></div>
+                  </div>
+                  <div class="app__grid2">
+                    <div class="panel">
+                      <div class="panel__head"><b>Produtos</b><span>hoje</span></div>
+                      <table class="tbl">
+                        <thead><tr><th>Produto</th><th>Tem</th><th>Último uso</th><th>Situação</th></tr></thead>
+                        <tbody>
+                          <tr><td>Adubo de plantio</td><td>42 t</td><td>T7 · ontem</td><td><span class="tagx ok">Suficiente</span></td></tr>
+                          <tr><td>Ureia</td><td>6 t</td><td>T4 · seg</td><td><span class="tagx warn">Acabando</span></td></tr>
+                          <tr><td>Semente de milho</td><td>120 sacos</td><td>T7 · 3 dias</td><td><span class="tagx ok">Suficiente</span></td></tr>
+                          <tr><td>Herbicida</td><td>85 L</td><td>T2 · sex</td><td><span class="tagx warn">Acabando</span></td></tr>
+                          <tr><td>Fungicida</td><td>210 L</td><td>T3 · qui</td><td><span class="tagx ok">Suficiente</span></td></tr>
+                          <tr><td>Óleo diesel</td><td>900 L</td><td>hoje</td><td><span class="tagx warn">Acabando</span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div class="panel">
+                      <div class="panel__head"><b>Para onde foi</b><span>em %</span></div>
+                      <div class="cats">
+                        <div><span>Adubo</span><i style="--w:46%"></i><b>46</b></div>
+                        <div><span>Defensivo</span><i style="--w:31%"></i><b>31</b></div>
+                        <div><span>Semente</span><i style="--w:23%"></i><b>23</b></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tela: Aplicações -->
+                <div class="app__screen" data-screen="aplicacoes">
+                  <h4>Aplicações</h4>
+                  <div class="week">
+                    <div><span>Seg</span><b>12</b></div><div class="is-today"><span>Ter</span><b>13</b></div><div><span>Qua</span><b>14</b><i></i></div><div><span>Qui</span><b>15</b></div><div><span>Sex</span><b>16</b><i></i></div><div><span>Sáb</span><b>17</b></div><div><span>Dom</span><b>18</b></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Próximas aplicações</b><span>7 dias</span></div>
+                    <ul class="list list--care">
+                      <li><b>Fungicida</b><span>T3 · 62 hectares</span><span class="tagx warn">Hoje</span></li>
+                      <li><b>Adubo de cobertura</b><span>T7 · 64 hectares</span><span class="tagx">Qua, 14</span></li>
+                      <li><b>Inseticida</b><span>T2 · 46 hectares</span><span class="tagx">Sex, 16</span></li>
+                      <li><b>Herbicida</b><span>T10 · 48 hectares</span><span class="tagx">Sáb, 17</span></li>
+                      <li><b>Fungicida</b><span>T1 · 58 hectares</span><span class="tagx ok">Feito</span></li>
+                      <li><b>Adubo de cobertura</b><span>T4 · 70 hectares</span><span class="tagx ok">Feito</span></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Tela: Custos -->
+                <div class="app__screen" data-screen="custos">
+                  <h4>Custo por hectare</h4>
+                  <div class="kpis kpis--3">
+                    <div class="kpi"><span>Custo médio</span><b>R$ 4.850</b><em>por hectare</em></div>
+                    <div class="kpi"><span>Retorno médio</span><b>R$ 7.130</b><em class="up">por hectare</em></div>
+                    <div class="kpi"><span>Melhor talhão</span><b>T4</b><em class="up">sobrou R$ 3.400 por hectare</em></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Retorno e custo por talhão</b><span><i class="lg lg--a"></i>Retorno <i class="lg lg--c"></i>Custo</span></div>
+                    <div class="bars">
+                      <div><i style="--h:74%"></i><i style="--h:50%"></i><span>T1</span></div>
+                      <div><i style="--h:56%"></i><i style="--h:52%"></i><span>T3</span></div>
+                      <div><i style="--h:88%"></i><i style="--h:54%"></i><span>T4</span></div>
+                      <div><i style="--h:66%"></i><i style="--h:48%"></i><span>T5</span></div>
+                      <div><i style="--h:70%"></i><i style="--h:51%"></i><span>T9</span></div>
+                      <div><i style="--h:52%"></i><i style="--h:49%"></i><span>T12</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="device__base"></div>
+      </div>
+      <p class="tour__note">Em breve · tela ilustrativa, dados de exemplo</p>
+    </div>
+  </div>
+
+  <div class="tour__steps container">
+    <div class="step step--intro" data-step="intro">
+      <div class="step__box">
+        <p class="eyebrow">Em breve · GDR Safra</p>
+        <h2 id="safra-titulo" class="display">A safra inteira.<br>Sem surpresa.</h2>
+        <p class="lead">Do plantio à colheita, cada talhão com a sua conta. Você vai saber onde o dinheiro entrou e onde ele voltou.</p>
+      </div>
+    </div>
+    <article class="step" data-step="talhoes">
+      <div class="step__box">
+        <span class="step__num">01</span>
+        <h3>Talhões</h3>
+        <p>Área, cultura e histórico de cada talhão. A lavoura inteira num lugar só, sem caçar papel.</p>
+      </div>
+    </article>
+    <article class="step" data-step="colheita">
+      <div class="step__box">
+        <span class="step__num">02</span>
+        <h3>Plantio e colheita</h3>
+        <p>O que já foi colhido, o que está no ponto e o que ainda falta. É só olhar o mapa.</p>
+      </div>
+    </article>
+    <article class="step" data-step="insumos">
+      <div class="step__box">
+        <span class="step__num">03</span>
+        <h3>Insumos</h3>
+        <p>Semente, adubo e defensivo: quanto tem no galpão e quanto foi para cada talhão.</p>
+      </div>
+    </article>
+    <article class="step" data-step="aplicacoes">
+      <div class="step__box">
+        <span class="step__num">04</span>
+        <h3>Aplicações</h3>
+        <p>Calendário de cada talhão, com aviso antes da data. Nenhuma aplicação esquecida.</p>
+      </div>
+    </article>
+    <article class="step" data-step="custos">
+      <div class="step__box">
+        <span class="step__num">05</span>
+        <h3>Custo por hectare</h3>
+        <p>Quanto custou e quanto voltou, talhão por talhão. Saiba qual deles paga a conta.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="destaques section theme-night" aria-labelledby="safra-dia-titulo">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">Em breve · GDR Safra</p>
+      <h2 id="safra-dia-titulo" class="display">Um dia na lavoura,<br>com o GDR.</h2>
+    </div>
+  </div>
+
+  <div class="gallery" data-gallery aria-roledescription="carrossel" aria-label="Um dia com o GDR Safra">
+    <ul class="gallery__track" data-gallery-track>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="1 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/lavoura-amanhecer-800.avif 800w, images/lavoura-amanhecer-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/lavoura-amanhecer-800.webp 800w, images/lavoura-amanhecer-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/lavoura-amanhecer-800.jpg" srcset="images/lavoura-amanhecer-800.jpg 800w, images/lavoura-amanhecer-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Lavoura ao amanhecer" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>6h · Talhão.</b> O dia começa com a lista do que fazer em cada talhão.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="2 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/plantio-lavoura-800.avif 800w, images/plantio-lavoura-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/plantio-lavoura-800.webp 800w, images/plantio-lavoura-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/plantio-lavoura-800.jpg" srcset="images/plantio-lavoura-800.jpg 800w, images/plantio-lavoura-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Trator plantando na lavoura" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>9h · Plantio.</b> Sem sinal na lavoura, o registro fica salvo no celular.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="3 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/aplicacao-lavoura-800.avif 800w, images/aplicacao-lavoura-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/aplicacao-lavoura-800.webp 800w, images/aplicacao-lavoura-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/aplicacao-lavoura-800.jpg" srcset="images/aplicacao-lavoura-800.jpg 800w, images/aplicacao-lavoura-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Pulverizador trabalhando na lavoura" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>14h · Aplicação.</b> O que sai do galpão já entra na conta do talhão.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="4 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/fechamento-mes-800.avif 800w, images/fechamento-mes-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/fechamento-mes-800.webp 800w, images/fechamento-mes-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/fechamento-mes-800.jpg" srcset="images/fechamento-mes-800.jpg 800w, images/fechamento-mes-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Produtor conferindo os números da fazenda no fim do dia" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>19h · Fechamento.</b> Você vê o dia da lavoura inteiro, de onde estiver.</figcaption>
+          </figure>
+        </li>
+    </ul>
+
+    <div class="gallery__controls container">
+      <div class="gallery__dots" data-gallery-dots>
+          <button type="button" aria-label="Ir para o destaque 1"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 2"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 3"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 4"><span></span></button>
+      </div>
+      <button class="gallery__play" type="button" data-gallery-play aria-label="Pausar destaques">
+        <svg class="ic ic--pause"><use href="#i-pause"/></svg><svg class="ic ic--play"><use href="#i-play"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- RAMO: GDR LEITE (em breve) -->
+<div data-ramo="leite" hidden>
+<section class="sistema theme-night" aria-labelledby="leite-titulo" data-tour>
+  <div class="tour__stage">
+    <div class="giant" aria-hidden="true" data-giant>
+      <span data-giant-row="1">LEITE</span>
+      <span data-giant-row="2">GDR</span>
+    </div>
+    <div class="tour__device" data-tour-device>
+      <div class="device" role="img" aria-label="Tela ilustrativa do GDR Leite, com dados de exemplo">
+        <div class="device__lid">
+          <div class="device__screen" data-scale-box>
+            <div class="app" aria-hidden="true">
+              <aside class="app__side">
+                <div class="app__brand"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><small>Leite</small></div>
+                <ul class="app__nav">
+                  <li data-nav-screen="vacas" class="is-active"><svg class="ic"><use href="#i-tag"/></svg>Vacas</li>
+                  <li data-nav-screen="producao"><svg class="ic"><use href="#i-milk"/></svg>Produção</li>
+                  <li data-nav-screen="reproducao"><svg class="ic"><use href="#i-heart"/></svg>Reprodução</li>
+                  <li data-nav-screen="saude"><svg class="ic"><use href="#i-syringe"/></svg>Saúde</li>
+                  <li data-nav-screen="litro"><svg class="ic"><use href="#i-wallet"/></svg>Custo do litro</li>
+                </ul>
+                <div class="app__sync"><i></i>Tudo salvo</div>
+              </aside>
+              <div class="app__main">
+                <div class="app__top">
+                  <div><b>Fazenda Boa Vista</b><span>Dados ilustrativos</span></div>
+                  <div class="app__search">Buscar vaca, lote…</div>
+                  <div class="app__avatar">GD</div>
+                </div>
+
+                <!-- Tela: Vacas -->
+                <div class="app__screen is-active" data-screen="vacas">
+                  <h4>Vacas</h4>
+                  <div class="kpis">
+                    <div class="kpi"><span>Vacas em leite</span><b>86</b><em>de 110 no total</em></div>
+                    <div class="kpi"><span>Leite por dia</span><b>2.064 L</b><em class="up">+96 L na semana</em></div>
+                    <div class="kpi"><span>Média por vaca</span><b>24 L</b><em class="up">por dia</em></div>
+                    <div class="kpi"><span>Vacas secas</span><b>24</b><em>9 parem este mês</em></div>
+                  </div>
+                  <div class="app__grid2">
+                    <div class="panel">
+                      <div class="panel__head"><b>Em leite</b><span>Lote 1</span></div>
+                      <table class="tbl">
+                        <thead><tr><th>Vaca</th><th>Raça</th><th>Litros/dia</th><th>Cria</th><th>Situação</th></tr></thead>
+                        <tbody>
+                          <tr><td>Mimosa</td><td>Girolando</td><td>31 L</td><td>2ª</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Pintada</td><td>Holandesa</td><td>34 L</td><td>3ª</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Estrela</td><td>Girolando</td><td>22 L</td><td>1ª</td><td><span class="tagx warn">Caiu</span></td></tr>
+                          <tr><td>Boneca</td><td>Jersey</td><td>19 L</td><td>4ª</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Princesa</td><td>Holandesa</td><td>36 L</td><td>2ª</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Morena</td><td>Girolando</td><td>14 L</td><td>5ª</td><td><span class="tagx sell">Secar</span></td></tr>
+                          <tr><td>Fortuna</td><td>Girolando</td><td>27 L</td><td>2ª</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Jabuticaba</td><td>Holandesa</td><td>20 L</td><td>3ª</td><td><span class="tagx warn">Caiu</span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div class="panel">
+                      <div class="panel__head"><b>Rebanho</b><span>110 vacas</span></div>
+                      <div class="cats">
+                        <div><span>Em leite</span><i style="--w:78%"></i><b>86</b></div>
+                        <div><span>Secas</span><i style="--w:22%"></i><b>24</b></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tela: Produção -->
+                <div class="app__screen" data-screen="producao">
+                  <h4>Produção de leite</h4>
+                  <div class="app__grid2 app__grid2--wide">
+                    <div class="panel">
+                      <div class="panel__head"><b>Litros por dia</b><span><i class="lg lg--a"></i>Este ano <i class="lg lg--b"></i>Ano passado</span></div>
+                      <svg class="chart" viewBox="0 0 600 260" preserveAspectRatio="none">
+                        <g class="chart__grid"><path d="M0 40H600M0 100H600M0 160H600M0 220H600"/></g>
+                        <path class="chart__area" d="M0 184 L100 170 L200 158 L300 132 L400 118 L500 96 L600 78 L600 260 L0 260Z"/>
+                        <path class="chart__line chart__line--b" d="M0 196 L100 188 L200 180 L300 166 L400 160 L500 150 L600 142"/>
+                        <path class="chart__line" d="M0 184 L100 170 L200 158 L300 132 L400 118 L500 96 L600 78"/>
+                        <circle class="chart__dot" cx="600" cy="78" r="6"/>
+                      </svg>
+                      <div class="chart__x"><span>Jan</span><span>Fev</span><span>Mar</span><span>Abr</span><span>Mai</span><span>Jun</span><span>Jul</span></div>
+                    </div>
+                    <div class="panel">
+                      <div class="panel__head"><b>Ordenha de hoje</b><span>manhã</span></div>
+                      <ul class="list">
+                        <li><b>Princesa</b><span>19 L</span><em class="up">+1,2</em></li>
+                        <li><b>Pintada</b><span>18 L</span><em class="up">+0,8</em></li>
+                        <li><b>Mimosa</b><span>16 L</span><em class="up">+0,5</em></li>
+                        <li><b>Estrela</b><span>9 L</span><em class="down">−3,1</em></li>
+                        <li><b>Fortuna</b><span>14 L</span><em class="up">+0,4</em></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="kpis kpis--3 kpis--after">
+                    <div class="kpi"><span>Leite no mês</span><b>61.900 L</b><em class="up">+5% que no mês passado</em></div>
+                    <div class="kpi"><span>Melhor vaca</span><b>Princesa</b><em class="up">36 L por dia</em></div>
+                    <div class="kpi"><span>Para olhar</span><b>2 vacas</b><em class="down">caíram mais de 3 L</em></div>
+                  </div>
+                </div>
+
+                <!-- Tela: Reprodução -->
+                <div class="app__screen" data-screen="reproducao">
+                  <h4>Reprodução</h4>
+                  <div class="kpis">
+                    <div class="kpi"><span>Prenhas</span><b>61</b><em class="up">de 110 vacas</em></div>
+                    <div class="kpi"><span>Cobertas</span><b>22</b><em>esperando confirmar</em></div>
+                    <div class="kpi"><span>Vazias</span><b>27</b><em class="down">8 há mais de 90 dias</em></div>
+                    <div class="kpi"><span>Partos no mês</span><b>9</b><em>próximo em 2 dias</em></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Próximos passos</b><span>15 dias</span></div>
+                    <ul class="list list--care">
+                      <li><b>Morena</b><span>Parto previsto</span><span class="tagx warn">Qui, 15</span></li>
+                      <li><b>Violeta</b><span>Confirmar prenhez</span><span class="tagx">Sex, 16</span></li>
+                      <li><b>Estrela</b><span>Cobrir de novo</span><span class="tagx">Sáb, 17</span></li>
+                      <li><b>Boneca</b><span>Secar antes do parto</span><span class="tagx">Ter, 20</span></li>
+                      <li><b>Fortuna</b><span>Prenhez confirmada</span><span class="tagx ok">Feito</span></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Tela: Saúde -->
+                <div class="app__screen" data-screen="saude">
+                  <h4>Saúde do rebanho</h4>
+                  <div class="week">
+                    <div><span>Seg</span><b>12</b></div><div class="is-today"><span>Ter</span><b>13</b></div><div><span>Qua</span><b>14</b><i></i></div><div><span>Qui</span><b>15</b></div><div><span>Sex</span><b>16</b><i></i></div><div><span>Sáb</span><b>17</b></div><div><span>Dom</span><b>18</b></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Próximos cuidados</b><span>7 dias</span></div>
+                    <ul class="list list--care">
+                      <li><b>Teste de mastite</b><span>Lote 1 · 42 vacas</span><span class="tagx warn">Hoje</span></li>
+                      <li><b>Aftosa (reforço)</b><span>Lote 2 · 44 vacas</span><span class="tagx">Qua, 14</span></li>
+                      <li><b>Casqueamento</b><span>12 vacas</span><span class="tagx">Sex, 16</span></li>
+                      <li><b>Vermífugo</b><span>Bezerras · 18 cabeças</span><span class="tagx">Sáb, 17</span></li>
+                      <li><b>Leite fora do tanque</b><span>Estrela · até sexta</span><span class="tagx warn">Atenção</span></li>
+                      <li><b>Brucelose</b><span>Novilhas · 14 cabeças</span><span class="tagx ok">Feito</span></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Tela: Custo do litro -->
+                <div class="app__screen" data-screen="litro">
+                  <h4>Custo do litro</h4>
+                  <div class="kpis kpis--3">
+                    <div class="kpi"><span>Custo do litro</span><b>R$ 2,10</b><em class="up">R$ 0,08 a menos no mês</em></div>
+                    <div class="kpi"><span>Preço recebido</span><b>R$ 2,60</b><em>por litro</em></div>
+                    <div class="kpi"><span>Sobra por litro</span><b>R$ 0,50</b><em class="up">R$ 31 mil no mês</em></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Preço e custo do litro</b><span><i class="lg lg--a"></i>Preço <i class="lg lg--c"></i>Custo</span></div>
+                    <div class="bars">
+                      <div><i style="--h:70%"></i><i style="--h:64%"></i><span>Fev</span></div>
+                      <div><i style="--h:72%"></i><i style="--h:65%"></i><span>Mar</span></div>
+                      <div><i style="--h:74%"></i><i style="--h:63%"></i><span>Abr</span></div>
+                      <div><i style="--h:78%"></i><i style="--h:64%"></i><span>Mai</span></div>
+                      <div><i style="--h:80%"></i><i style="--h:66%"></i><span>Jun</span></div>
+                      <div><i style="--h:84%"></i><i style="--h:62%"></i><span>Jul</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="device__base"></div>
+      </div>
+      <p class="tour__note">Em breve · tela ilustrativa, dados de exemplo</p>
+    </div>
+  </div>
+
+  <div class="tour__steps container">
+    <div class="step step--intro" data-step="intro">
+      <div class="step__box">
+        <p class="eyebrow">Em breve · GDR Leite</p>
+        <h2 id="leite-titulo" class="display">Cada litro<br>conta.</h2>
+        <p class="lead">Da primeira ordenha ao fim do mês. Você vai saber quanto cada vaca dá e quanto cada litro custa.</p>
+      </div>
+    </div>
+    <article class="step" data-step="vacas">
+      <div class="step__box">
+        <span class="step__num">01</span>
+        <h3>Vacas</h3>
+        <p>Cada vaca com a sua ficha: produção, cria, saúde e histórico. Sem depender da memória de ninguém.</p>
+      </div>
+    </article>
+    <article class="step" data-step="producao">
+      <div class="step__box">
+        <span class="step__num">02</span>
+        <h3>Produção de leite</h3>
+        <p>Ordenhou, anotou. Veja quem está dando mais leite e quem caiu de uma semana para a outra.</p>
+      </div>
+    </article>
+    <article class="step" data-step="reproducao">
+      <div class="step__box">
+        <span class="step__num">03</span>
+        <h3>Reprodução</h3>
+        <p>Quem está prenha, quem vai parir e quem precisa ser coberta. Vaca parada não passa despercebida.</p>
+      </div>
+    </article>
+    <article class="step" data-step="saude">
+      <div class="step__box">
+        <span class="step__num">04</span>
+        <h3>Saúde do rebanho</h3>
+        <p>Vacina, mastite e leite que não pode ir para o tanque. O aviso chega antes do prejuízo.</p>
+      </div>
+    </article>
+    <article class="step" data-step="litro">
+      <div class="step__box">
+        <span class="step__num">05</span>
+        <h3>Custo do litro</h3>
+        <p>Ração, mão de obra, remédio: quanto custa tirar cada litro e quanto sobra no fim do mês.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="destaques section theme-night" aria-labelledby="leite-dia-titulo">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">Em breve · GDR Leite</p>
+      <h2 id="leite-dia-titulo" class="display">Um dia na ordenha,<br>com o GDR.</h2>
+    </div>
+  </div>
+
+  <div class="gallery" data-gallery aria-roledescription="carrossel" aria-label="Um dia com o GDR Leite">
+    <ul class="gallery__track" data-gallery-track>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="1 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/ordenha-manha-800.avif 800w, images/ordenha-manha-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/ordenha-manha-800.webp 800w, images/ordenha-manha-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/ordenha-manha-800.jpg" srcset="images/ordenha-manha-800.jpg 800w, images/ordenha-manha-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Vacas na primeira ordenha do dia" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>5h · Ordenha.</b> Os litros de cada vaca ficam anotados na hora.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="2 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/trato-vacas-800.avif 800w, images/trato-vacas-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/trato-vacas-800.webp 800w, images/trato-vacas-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/trato-vacas-800.jpg" srcset="images/trato-vacas-800.jpg 800w, images/trato-vacas-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Vacas leiteiras no cocho" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>9h · Trato.</b> A ração de cada lote já entra no custo do litro.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="3 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/ordenha-tarde-800.avif 800w, images/ordenha-tarde-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/ordenha-tarde-800.webp 800w, images/ordenha-tarde-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/ordenha-tarde-800.jpg" srcset="images/ordenha-tarde-800.jpg 800w, images/ordenha-tarde-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Segunda ordenha no fim da tarde" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>15h · Segunda ordenha.</b> Se uma vaca caiu de produção, o aviso aparece.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="4 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/fechamento-mes-800.avif 800w, images/fechamento-mes-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/fechamento-mes-800.webp 800w, images/fechamento-mes-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/fechamento-mes-800.jpg" srcset="images/fechamento-mes-800.jpg 800w, images/fechamento-mes-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Produtor conferindo os números da fazenda no fim do dia" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>19h · Fechamento.</b> Você vê quanto leite saiu e quanto custou, de onde estiver.</figcaption>
+          </figure>
+        </li>
+    </ul>
+
+    <div class="gallery__controls container">
+      <div class="gallery__dots" data-gallery-dots>
+          <button type="button" aria-label="Ir para o destaque 1"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 2"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 3"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 4"><span></span></button>
+      </div>
+      <button class="gallery__play" type="button" data-gallery-play aria-label="Pausar destaques">
+        <svg class="ic ic--pause"><use href="#i-pause"/></svg><svg class="ic ic--play"><use href="#i-play"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- RAMO: GDR ELITE (em breve) -->
+<div data-ramo="elite" hidden>
+<section class="sistema theme-night" aria-labelledby="elite-titulo" data-tour>
+  <div class="tour__stage">
+    <div class="giant" aria-hidden="true" data-giant>
+      <span data-giant-row="1">ELITE</span>
+      <span data-giant-row="2">GDR</span>
+    </div>
+    <div class="tour__device" data-tour-device>
+      <div class="device" role="img" aria-label="Tela ilustrativa do GDR Elite, com dados de exemplo">
+        <div class="device__lid">
+          <div class="device__screen" data-scale-box>
+            <div class="app" aria-hidden="true">
+              <aside class="app__side">
+                <div class="app__brand"><img src="images/logo/gdr-emblema-160.png" width="28" height="25" alt=""><b>GDR</b><small>Elite</small></div>
+                <ul class="app__nav">
+                  <li data-nav-screen="animais" class="is-active"><svg class="ic"><use href="#i-tag"/></svg>Animais</li>
+                  <li data-nav-screen="genealogia"><svg class="ic"><use href="#i-tree"/></svg>Genealogia</li>
+                  <li data-nav-screen="treinos"><svg class="ic"><use href="#i-timer"/></svg>Treinos</li>
+                  <li data-nav-screen="saude"><svg class="ic"><use href="#i-syringe"/></svg>Saúde</li>
+                  <li data-nav-screen="gastos"><svg class="ic"><use href="#i-wallet"/></svg>Gastos</li>
+                </ul>
+                <div class="app__sync"><i></i>Tudo salvo</div>
+              </aside>
+              <div class="app__main">
+                <div class="app__top">
+                  <div><b>Haras Boa Vista</b><span>Dados ilustrativos</span></div>
+                  <div class="app__search">Buscar animal…</div>
+                  <div class="app__avatar">GD</div>
+                </div>
+
+                <!-- Tela: Animais -->
+                <div class="app__screen is-active" data-screen="animais">
+                  <h4>Animais</h4>
+                  <div class="kpis">
+                    <div class="kpi"><span>Animais</span><b>38</b><em>no haras</em></div>
+                    <div class="kpi"><span>Em treino</span><b>14</b><em class="up">5 começaram este mês</em></div>
+                    <div class="kpi"><span>Matrizes</span><b>11</b><em>4 prenhas</em></div>
+                    <div class="kpi"><span>À venda</span><b>6</b><em class="up">2 com visita marcada</em></div>
+                  </div>
+                  <div class="app__grid2">
+                    <div class="panel">
+                      <div class="panel__head"><b>Plantel</b><span>Cocheira 1</span></div>
+                      <table class="tbl">
+                        <thead><tr><th>Animal</th><th>Raça</th><th>Idade</th><th>Função</th><th>Situação</th></tr></thead>
+                        <tbody>
+                          <tr><td>Estrela da Serra</td><td>Mangalarga</td><td>5 anos</td><td>Matriz</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Trovão do Vale</td><td>Mangalarga</td><td>9 anos</td><td>Garanhão</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Faísca</td><td>Quarto de Milha</td><td>4 anos</td><td>Treino</td><td><span class="tagx warn">Ferrar</span></td></tr>
+                          <tr><td>Duque</td><td>Quarto de Milha</td><td>6 anos</td><td>Treino</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Aurora</td><td>Crioulo</td><td>3 anos</td><td>Doma</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Imperador</td><td>Crioulo</td><td>7 anos</td><td>À venda</td><td><span class="tagx sell">Visita</span></td></tr>
+                          <tr><td>Serena</td><td>Mangalarga</td><td>12 anos</td><td>Matriz</td><td><span class="tagx ok">Em dia</span></td></tr>
+                          <tr><td>Cometa</td><td>Campolina</td><td>2 anos</td><td>Potro</td><td><span class="tagx warn">Vacinar</span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <div class="panel">
+                      <div class="panel__head"><b>Grupos</b><span>38 animais</span></div>
+                      <div class="cats">
+                        <div><span>Treino</span><i style="--w:37%"></i><b>14</b></div>
+                        <div><span>Matrizes</span><i style="--w:29%"></i><b>11</b></div>
+                        <div><span>Potros</span><i style="--w:34%"></i><b>13</b></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tela: Genealogia -->
+                <div class="app__screen" data-screen="genealogia">
+                  <h4>Genealogia</h4>
+                  <div class="ped">
+                    <div class="ped__me"><b>Estrela da Serra</b><span>Mangalarga Marchador · 5 anos</span></div>
+                    <div class="ped__col"><div class=""><b>Trovão do Vale</b><span>Pai</span></div><div class=""><b>Lua Branca</b><span>Mãe</span></div></div>
+                    <div class="ped__col"><div class=""><b>Raio do Vale</b><span>Avô paterno</span></div><div class=""><b>Serena</b><span>Avó paterna</span></div><div class=""><b>Conde da Mata</b><span>Avô materno</span></div><div class=""><b>Lua Nova</b><span>Avó materna</span></div></div>
+                  </div>
+                  <div class="kpis kpis--3 kpis--after">
+                    <div class="kpi"><span>Filhos registrados</span><b>3</b><em>2 fêmeas e 1 macho</em></div>
+                    <div class="kpi"><span>Irmãos no haras</span><b>4</b><em>por parte de pai</em></div>
+                    <div class="kpi"><span>Documentos</span><b>Em dia</b><em class="up">registro e exames</em></div>
+                  </div>
+                </div>
+
+                <!-- Tela: Treinos -->
+                <div class="app__screen" data-screen="treinos">
+                  <h4>Treinos e provas</h4>
+                  <div class="app__grid2 app__grid2--wide">
+                    <div class="panel">
+                      <div class="panel__head"><b>Nota dos treinos</b><span><i class="lg lg--a"></i>Duque <i class="lg lg--b"></i>Média do haras</span></div>
+                      <svg class="chart" viewBox="0 0 600 260" preserveAspectRatio="none">
+                        <g class="chart__grid"><path d="M0 40H600M0 100H600M0 160H600M0 220H600"/></g>
+                        <path class="chart__area" d="M0 196 L100 180 L200 168 L300 140 L400 120 L500 104 L600 74 L600 260 L0 260Z"/>
+                        <path class="chart__line chart__line--b" d="M0 190 L100 184 L200 176 L300 168 L400 160 L500 152 L600 146"/>
+                        <path class="chart__line" d="M0 196 L100 180 L200 168 L300 140 L400 120 L500 104 L600 74"/>
+                        <circle class="chart__dot" cx="600" cy="74" r="6"/>
+                      </svg>
+                      <div class="chart__x"><span>Jan</span><span>Fev</span><span>Mar</span><span>Abr</span><span>Mai</span><span>Jun</span><span>Jul</span></div>
+                    </div>
+                    <div class="panel">
+                      <div class="panel__head"><b>Treinos de hoje</b><span>manhã</span></div>
+                      <ul class="list">
+                        <li><b>Duque</b><span>45 min</span><em class="up">8,9</em></li>
+                        <li><b>Faísca</b><span>30 min</span><em class="up">8,1</em></li>
+                        <li><b>Aurora</b><span>40 min</span><em class="up">7,6</em></li>
+                        <li><b>Imperador</b><span>35 min</span><em class="up">8,4</em></li>
+                        <li><b>Cometa</b><span>20 min</span><em class="down">6,8</em></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="kpis kpis--3 kpis--after">
+                    <div class="kpi"><span>Treinos no mês</span><b>96</b><em>em 14 animais</em></div>
+                    <div class="kpi"><span>Melhor evolução</span><b>Duque</b><em class="up">+1,4 na nota</em></div>
+                    <div class="kpi"><span>Próxima prova</span><b>24 de julho</b><em>3 animais inscritos</em></div>
+                  </div>
+                </div>
+
+                <!-- Tela: Saúde -->
+                <div class="app__screen" data-screen="saude">
+                  <h4>Saúde e cuidados</h4>
+                  <div class="week">
+                    <div><span>Seg</span><b>12</b></div><div class="is-today"><span>Ter</span><b>13</b></div><div><span>Qua</span><b>14</b><i></i></div><div><span>Qui</span><b>15</b></div><div><span>Sex</span><b>16</b><i></i></div><div><span>Sáb</span><b>17</b></div><div><span>Dom</span><b>18</b></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Próximos cuidados</b><span>7 dias</span></div>
+                    <ul class="list list--care">
+                      <li><b>Ferrageamento</b><span>Faísca e Duque</span><span class="tagx warn">Hoje</span></li>
+                      <li><b>Vacina de gripe</b><span>Cocheira 1 · 12 animais</span><span class="tagx">Qua, 14</span></li>
+                      <li><b>Exame de mormo</b><span>3 animais da prova</span><span class="tagx">Sex, 16</span></li>
+                      <li><b>Dentista</b><span>Trovão do Vale</span><span class="tagx">Sáb, 17</span></li>
+                      <li><b>Vermífugo</b><span>Potros · 13 animais</span><span class="tagx ok">Feito</span></li>
+                      <li><b>Exame de anemia</b><span>Cocheira 2 · 10 animais</span><span class="tagx ok">Feito</span></li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Tela: Gastos -->
+                <div class="app__screen" data-screen="gastos">
+                  <h4>Gastos e vendas</h4>
+                  <div class="kpis kpis--3">
+                    <div class="kpi"><span>Entradas no mês</span><b>R$ 92 mil</b><em class="up">venda de 1 animal</em></div>
+                    <div class="kpi"><span>Gastos no mês</span><b>R$ 57 mil</b><em>ração, veterinário, equipe</em></div>
+                    <div class="kpi"><span>Custo por animal</span><b>R$ 1.500</b><em>por mês</em></div>
+                  </div>
+                  <div class="panel">
+                    <div class="panel__head"><b>Entradas e gastos</b><span><i class="lg lg--a"></i>Entradas <i class="lg lg--c"></i>Gastos</span></div>
+                    <div class="bars">
+                      <div><i style="--h:48%"></i><i style="--h:44%"></i><span>Fev</span></div>
+                      <div><i style="--h:36%"></i><i style="--h:45%"></i><span>Mar</span></div>
+                      <div><i style="--h:66%"></i><i style="--h:46%"></i><span>Abr</span></div>
+                      <div><i style="--h:42%"></i><i style="--h:44%"></i><span>Mai</span></div>
+                      <div><i style="--h:70%"></i><i style="--h:48%"></i><span>Jun</span></div>
+                      <div><i style="--h:84%"></i><i style="--h:52%"></i><span>Jul</span></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="device__base"></div>
+      </div>
+      <p class="tour__note">Em breve · tela ilustrativa, dados de exemplo</p>
+    </div>
+  </div>
+
+  <div class="tour__steps container">
+    <div class="step step--intro" data-step="intro">
+      <div class="step__box">
+        <p class="eyebrow">Em breve · GDR Elite</p>
+        <h2 id="elite-titulo" class="display">Cada animal,<br>uma história.</h2>
+        <p class="lead">Origem, treino e saúde guardados numa ficha só, do nascimento à venda. Animal de elite pede cuidado de elite.</p>
+      </div>
+    </div>
+    <article class="step" data-step="animais">
+      <div class="step__box">
+        <span class="step__num">01</span>
+        <h3>Ficha do animal</h3>
+        <p>Registro, raça, idade e documentos de cada animal. Tudo à mão quando o comprador perguntar.</p>
+      </div>
+    </article>
+    <article class="step" data-step="genealogia">
+      <div class="step__box">
+        <span class="step__num">02</span>
+        <h3>Genealogia</h3>
+        <p>Pai, mãe e avós de cada animal, sem papel perdido. A origem que dá valor, pronta para mostrar.</p>
+      </div>
+    </article>
+    <article class="step" data-step="treinos">
+      <div class="step__box">
+        <span class="step__num">03</span>
+        <h3>Treinos e provas</h3>
+        <p>Anote cada treino e veja a evolução. Dá para saber quem está pronto e quem precisa de descanso.</p>
+      </div>
+    </article>
+    <article class="step" data-step="saude">
+      <div class="step__box">
+        <span class="step__num">04</span>
+        <h3>Saúde e cuidados</h3>
+        <p>Vacina, exame, casco e dente com data marcada. O aviso chega antes de vencer.</p>
+      </div>
+    </article>
+    <article class="step" data-step="gastos">
+      <div class="step__box">
+        <span class="step__num">05</span>
+        <h3>Gastos e vendas</h3>
+        <p>Quanto cada animal custa por mês e quanto já trouxe de volta. Paixão também merece conta certa.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="destaques section theme-night" aria-labelledby="elite-dia-titulo">
+  <div class="container">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow">Em breve · GDR Elite</p>
+      <h2 id="elite-dia-titulo" class="display">Um dia no haras,<br>com o GDR.</h2>
+    </div>
+  </div>
+
+  <div class="gallery" data-gallery aria-roledescription="carrossel" aria-label="Um dia com o GDR Elite">
+    <ul class="gallery__track" data-gallery-track>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="1 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/cocheira-manha-800.avif 800w, images/cocheira-manha-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/cocheira-manha-800.webp 800w, images/cocheira-manha-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/cocheira-manha-800.jpg" srcset="images/cocheira-manha-800.jpg 800w, images/cocheira-manha-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Cavalos na cocheira pela manhã" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>6h · Cocheira.</b> O trato de cada animal fica anotado, sem confusão.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="2 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/treino-pista-800.avif 800w, images/treino-pista-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/treino-pista-800.webp 800w, images/treino-pista-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/treino-pista-800.jpg" srcset="images/treino-pista-800.jpg 800w, images/treino-pista-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Cavalo em treino na pista" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>9h · Treino.</b> Terminou o treino, a evolução já aparece na ficha.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="3 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/cuidados-casco-800.avif 800w, images/cuidados-casco-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/cuidados-casco-800.webp 800w, images/cuidados-casco-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/cuidados-casco-800.jpg" srcset="images/cuidados-casco-800.jpg 800w, images/cuidados-casco-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Cuidado com o casco do cavalo" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>14h · Cuidados.</b> Casco, vacina e exame com aviso antes da data.</figcaption>
+          </figure>
+        </li>
+        <li class="gallery__item" aria-roledescription="slide" aria-label="4 de 4">
+          <figure data-media>
+            <picture>
+              <source type="image/avif" srcset="images/fechamento-mes-800.avif 800w, images/fechamento-mes-1600.avif 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <source type="image/webp" srcset="images/fechamento-mes-800.webp 800w, images/fechamento-mes-1600.webp 1600w" sizes="(min-width: 900px) 72vw, 86vw">
+              <img src="images/fechamento-mes-800.jpg" srcset="images/fechamento-mes-800.jpg 800w, images/fechamento-mes-1600.jpg 1600w" sizes="(min-width: 900px) 72vw, 86vw" width="1600" height="1000" alt="Criador conferindo os números do haras no fim do dia" loading="lazy" decoding="async">
+            </picture>
+            <figcaption><b>19h · Fechamento.</b> Você vê o dia do haras inteiro, de onde estiver.</figcaption>
+          </figure>
+        </li>
+    </ul>
+
+    <div class="gallery__controls container">
+      <div class="gallery__dots" data-gallery-dots>
+          <button type="button" aria-label="Ir para o destaque 1"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 2"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 3"><span></span></button>
+          <button type="button" aria-label="Ir para o destaque 4"><span></span></button>
+      </div>
+      <button class="gallery__play" type="button" data-gallery-play aria-label="Pausar destaques">
+        <svg class="ic ic--pause"><use href="#i-pause"/></svg><svg class="ic ic--play"><use href="#i-play"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+</div>
 
 <!-- 7. RAMOS (carrossel horizontal pinado) -->
 <section class="segmentos" id="segmentos" aria-labelledby="seg-titulo" data-segments>
@@ -557,13 +1419,13 @@
           <picture>
             <source type="image/avif" srcset="images/segmento-animais-esporte-800.avif 800w, images/segmento-animais-esporte-1600.avif 1600w" sizes="(min-width: 900px) 34vw, 82vw">
             <source type="image/webp" srcset="images/segmento-animais-esporte-800.webp 800w, images/segmento-animais-esporte-1600.webp 1600w" sizes="(min-width: 900px) 34vw, 82vw">
-            <img src="images/segmento-animais-esporte-800.jpg" srcset="images/segmento-animais-esporte-800.jpg 800w, images/segmento-animais-esporte-1600.jpg 1600w" sizes="(min-width: 900px) 34vw, 82vw" width="1600" height="2000" alt="Cavalo atleta em treino" loading="lazy" decoding="async">
+            <img src="images/segmento-animais-esporte-800.jpg" srcset="images/segmento-animais-esporte-800.jpg 800w, images/segmento-animais-esporte-1600.jpg 1600w" sizes="(min-width: 900px) 34vw, 82vw" width="1600" height="2000" alt="Cavalo de elite" loading="lazy" decoding="async">
           </picture>
           <div class="seg-card__body">
             <div class="seg-card__top"><span class="seg-card__num">04</span><span class="chip chip--soon">Em breve</span></div>
             <svg class="ic ic--lg"><use href="#i-trophy"/></svg>
             <h3>GDR Elite</h3>
-            <p>Cavalos e animais de esporte: ficha, genealogia, treinos, provas e saúde.</p>
+            <p>Cavalos e animais de elite: ficha, genealogia, treinos, provas e saúde.</p>
           </div>
         </li>
       </ul>
@@ -581,7 +1443,7 @@
     <dl class="stats">
       <div class="stat" data-stat><dt>ramos para o agro</dt><dd><span data-count="4">4</span></dd></div>
       <div class="stat" data-stat><dt>barras de sinal para registrar no pasto</dt><dd><span data-count="0" data-from="4">0</span></dd></div>
-      <div class="stat" data-stat><dt>app para a fazenda inteira</dt><dd><span data-count="1">1</span></dd></div>
+      <div class="stat" data-stat><dt>app para a fazenda inteira, em breve</dt><dd><span data-count="1">1</span></dd></div>
       <div class="stat" data-stat><dt>fazendas usando o GDR</dt><dd><span class="todo">{{PREENCHER}}</span></dd></div>
     </dl>
   </div>
@@ -601,7 +1463,7 @@
       <p class="eyebrow">Origem</p>
       <h2 id="origem-titulo" class="display">Feito por quem vive a fazenda.</h2>
       <p class="lead">O GDR nasceu na fazenda da família Domingues. Antes de virar software, cada ideia foi caderno, planilha e conversa no curral.</p>
-      <p>A fazenda é o nosso laboratório: toda tela é testada lá antes de chegar até você. Começamos pelo gado de corte e seguimos para a lavoura, o leite e os animais de esporte.</p>
+      <p>A fazenda é o nosso laboratório: toda tela é testada lá antes de chegar até você. Começamos pelo gado de corte e seguimos para a lavoura, o leite e os animais de elite.</p>
       <p class="origem__sign">Gui · fundador do GDR</p>
     </div>
   </div>
@@ -618,15 +1480,15 @@
     <div class="faq__list" data-reveal>
       <details class="acc">
         <summary>O GDR é só para gado?<svg class="ic"><use href="#i-plus"/></svg></summary>
-        <div class="acc__body"><p>Não. O GDR é um grupo com um ramo para cada campo: gado de corte, lavoura, leite e animais de esporte. O gado de corte vem primeiro e os outros chegam em seguida.</p></div>
+        <div class="acc__body"><p>Não. O GDR é um grupo com um ramo para cada campo: gado de corte, lavoura, leite e animais de elite. O gado de corte vem primeiro e os outros chegam em seguida.</p></div>
       </details>
       <details class="acc">
         <summary>Preciso de um app para cada atividade?<svg class="ic"><use href="#i-plus"/></svg></summary>
-        <div class="acc__body"><p>Não. É um app só. Se você tem gado e lavoura, vê tudo no mesmo lugar.</p></div>
+        <div class="acc__body"><p>Não vai precisar. Estamos preparando um app só: quem tem gado e lavoura vai ver tudo no mesmo lugar. Hoje, o que já existe é o GDR Gado de Corte.</p></div>
       </details>
       <details class="acc">
-        <summary>O que a IA faz?<svg class="ic"><use href="#i-plus"/></svg></summary>
-        <div class="acc__body"><p>Você pergunta do seu jeito, como “como está meu gado?”, e ela responde com os números da sua fazenda e o que precisa de atenção.</p></div>
+        <summary>O que a IA vai fazer?<svg class="ic"><use href="#i-plus"/></svg></summary>
+        <div class="acc__body"><p>Ela chega em breve. Você vai perguntar do seu jeito, como “como está meu gado?”, e ela vai responder com os números da sua fazenda e o que precisa de atenção.</p></div>
       </details>
       <details class="acc">
         <summary>Funciona sem internet?<svg class="ic"><use href="#i-plus"/></svg></summary>

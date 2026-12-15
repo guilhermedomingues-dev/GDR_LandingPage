@@ -24,7 +24,7 @@ O site fica na Vercel (https://gdr-landingpage.vercel.app) e é publicado sozinh
 | `css/mockup.css` | O "notebook" com o dashboard do sistema |
 | `js/main.js` | Liga tudo |
 | `js/animations/` | Animações reutilizáveis (reveal, scrubText, countUp, media, hero, tour, segments, footer, smooth) |
-| `js/ui/` | Navbar, FAQ, galeria, escala do mockup |
+| `js/ui/` | Navbar, FAQ, galeria, seletor de ramo, escala do mockup |
 | `images/originais/` | Fotos originais |
 | `tools/imagens.sh` | Gera AVIF/WebP/JPG otimizados a partir das originais |
 
@@ -55,10 +55,20 @@ Fotos esperadas (as atuais são provisórias, geradas nos tons da paleta):
 | `hero-pasto-aereo` | Hero | Drone, pasto com gado de corte, 2400 px+ |
 | `gado-nelore-close` | Card do hero e bento | Nelore de perto, com brinco |
 | `pasto-rodizio-aereo` | Bento | Piquetes vistos de cima |
-| `curral-pesagem`, `ronda-pasto`, `vacinacao-lote`, `fechamento-mes` | Galeria de destaques | 16:9 |
+| `curral-pesagem`, `ronda-pasto`, `vacinacao-lote` | Galeria do Gado de Corte | 16:10 |
+| `lavoura-amanhecer`, `plantio-lavoura`, `aplicacao-lavoura` | Galeria do Safra | 16:10 |
+| `ordenha-manha`, `trato-vacas`, `ordenha-tarde` | Galeria do Leite | 16:10 |
+| `cocheira-manha`, `treino-pista`, `cuidados-casco` | Galeria do Elite | 16:10 |
+| `fechamento-mes` | Último destaque de todas as galerias | 16:10 |
 | `segmento-gado-corte`, `segmento-graos`, `segmento-gado-leiteiro`, `segmento-animais-esporte` | Segmentos | Vertical 4:5 |
 | `familia-fazenda` | Origem | Vertical 4:5 |
 | `cta-por-do-sol-aereo` | CTA final | Drone ao pôr do sol |
+
+## Apps de cada ramo
+
+O seletor da seção "Um app só" mostra um bloco `<div data-ramo="...">` por vez (`corte`, `safra`, `leite`, `elite`).
+Cada bloco tem o tour com o notebook e a galeria "Um dia...". Mantenha 5 etapas em todos: assim a altura da página não muda na troca.
+Quando um ramo for lançado, tire o "Em breve" do bloco dele e do card na seção Ramos.
 
 ## Animações
 

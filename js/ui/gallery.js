@@ -74,9 +74,12 @@ export function initGallery(root) {
 
   syncPaused();
   setActive(0);
-  // centraliza o primeiro slide sem animação
-  requestAnimationFrame(() => {
+  // centraliza o primeiro slide sem animação (de novo quando a galeria deixa de estar escondida)
+  const reset = () => requestAnimationFrame(() => {
     const it = items[0];
     track.scrollLeft = it.offsetLeft - (track.clientWidth - it.clientWidth) / 2;
+    setActive(0);
   });
+  reset();
+  return { reset };
 }

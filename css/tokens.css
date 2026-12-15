@@ -53,6 +53,7 @@
   --max: 1280px;
   --gutter: clamp(20px, 5vw, 72px);
   --section-y: clamp(96px, 14vw, 200px);
+  --section-join: clamp(36px, 4vw, 56px); /* entre seções claras vizinhas: cada lado usa este valor */
   --gap: clamp(12px, 1.6vw, 20px);
 
   /* Formas */
