@@ -539,7 +539,8 @@
 
 /* ---------- 7. Números ---------- */
 .stats {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap);
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(12px, 4vw, 64px);
+  max-width: 960px; margin-inline: auto;
   margin-top: clamp(56px, 8vw, 112px);
 }
 .stat {
@@ -564,8 +565,6 @@
 }
 .stat dd .todo { font-size: 20px; line-height: 3; letter-spacing: 0; -webkit-text-fill-color: #D9A672; }
 .stat dt { position: relative; margin-top: 18px; font-size: 16px; color: var(--muted-dark); max-width: 20ch; }
-@media (max-width: 899.98px) { .stats { grid-template-columns: 1fr 1fr; row-gap: 48px; } .stat:last-child { grid-column: span 2; } }
-@media (min-width: 600px) and (max-width: 899.98px) { .stats { grid-template-columns: repeat(3, 1fr); } .stat:last-child { grid-column: auto; } }
 
 /* ---------- 8. Origem ---------- */
 .origem__grid { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 7vw, 120px); align-items: center; }

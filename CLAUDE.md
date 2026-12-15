@@ -12,10 +12,11 @@ Os ramos do grupo:
 |---|---|
 | GDR Pecuária | Gado de corte (o primeiro ramo) |
 | GDR Safra | Lavoura: soja, milho e cana |
-| GDR Leite | Gado leiteiro |
+| GDR Leiteiro | Gado leiteiro |
 | GDR Elite | Cavalos e animais de elite |
 
 - **GDR Pecuária** é o nome oficial e definitivo do app de gado de corte. Não use "GDR Gado de Corte". A expressão "gado de corte" continua valendo para falar da atividade.
+- Os nomes oficiais dos ramos são **GDR Pecuária, GDR Safra, GDR Leiteiro e GDR Elite**. Não use "GDR Leite".
 - O público do GDR Elite se chama **"animais de elite"**. Não use "animais de esporte".
 - Abertura, manifesto, menu, chamada final, rodapé, título e descrição da página falam do grupo e do agro como um todo.
 - Um ramo pode ter destaque na seção dele ou servir de exemplo, desde que fique claro que é **um dos ramos**. O GDR Pecuária aparece como "por onde começamos", não como o produto do site.
