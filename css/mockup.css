@@ -3,7 +3,7 @@
    O dashboard é desenhado em 1200×750 e escalado via --scale (JS).
    ========================================================= */
 
-.device { width: 100%; position: relative; }
+.device { --phone: 24%; width: 100%; position: relative; padding-right: 10%; } /* espaço para o celular ao lado */
 .device__lid {
   position: relative;
   padding: 1.6% 1.6% 2.2%;
@@ -235,3 +235,83 @@ em.down { color: var(--earth); }
   .bars { height: 120px; }
   .ped { height: 220px; }
 }
+
+/* ---------- Celular ao lado do notebook ----------
+   Criado em js/ui/mockup.js com uma cópia das telas. Desenhado em 270×560 px. */
+.phone {
+  position: absolute; right: 0; bottom: 0; z-index: 2;
+  width: var(--phone);
+  padding: .9%;
+  border-radius: clamp(14px, 2vw, 26px);
+  background: linear-gradient(160deg, #3A443C, #121814 55%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.16), 0 24px 50px -12px rgba(0,0,0,.75);
+}
+.phone__screen {
+  position: relative; overflow: hidden;
+  aspect-ratio: 270 / 560;
+  border-radius: clamp(11px, 1.7vw, 21px);
+  background: #F4F6F1;
+}
+.phone__screen::before { /* câmera */
+  content: ""; position: absolute; z-index: 1; top: 1.8%; left: 50%; width: 26%; height: 2.6%;
+  border-radius: 99px; background: #121814; transform: translateX(-50%);
+}
+.app.app--phone { display: block; width: 270px; height: 560px; font-size: 13px; }
+.app--phone .app__main { position: absolute; inset: 0; padding: 0; }
+.app--phone .app__screen { left: 14px; right: 14px; top: 44px; bottom: 0; }
+.app--phone .app__screen h4 { display: flex; align-items: center; gap: 8px; font-size: 20px; line-height: 1.05; margin-bottom: 14px; }
+.app--phone .app__screen h4::before { /* seta de voltar */
+  content: ""; flex: none; width: 9px; height: 9px; margin-left: 3px;
+  border: solid var(--field-deep); border-width: 0 0 2.5px 2.5px; transform: rotate(45deg);
+}
+.app--phone .app__grid2, .app--phone .app__grid2--wide { grid-template-columns: 1fr; gap: 10px; }
+.app--phone .kpis { grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+.app--phone .kpis .kpi:nth-child(4) { display: grid; }
+.app--phone .kpis--3 .kpi:first-child { grid-column: span 2; }
+.app--phone .kpis--after { margin: 10px 0 0; }
+.app--phone .kpi { padding: 10px 12px; border-radius: 14px; gap: 2px; align-content: start; }
+.app--phone .kpi span, .app--phone .kpi em { font-size: 12px; line-height: 1.25; }
+.app--phone .kpi b { font-size: 19px; letter-spacing: -.03em; white-space: nowrap; }
+.app--phone .panel { padding: 12px; border-radius: 14px; }
+.app--phone .panel__head { margin-bottom: 8px; flex-wrap: wrap; gap: 2px 8px; }
+.app--phone .panel__head b { font-size: 14px; }
+.app--phone .panel__head span { font-size: 11px; }
+.app--phone .panel__head .lg:first-child { margin-left: 0; }
+/* tabelas: só as colunas principais (2ª e 4ª somem nas de 5; a 3ª nas de 4) */
+.app--phone .tbl { font-size: 13px; letter-spacing: -.01em; }
+.app--phone .tbl tr > :nth-child(2):nth-last-child(4),
+.app--phone .tbl tr > :nth-child(4):nth-last-child(2),
+.app--phone .tbl tr > :nth-child(3):nth-last-child(2) { display: none; }
+.app--phone .tbl td { padding: 8px 6px 8px 0; }
+.app--phone .tbl td:last-child, .app--phone .tbl th:last-child { padding-right: 0; text-align: right; }
+.app--phone .tagx { font-size: 11px; padding: 3px 8px; white-space: nowrap; }
+.app--phone .chart { height: 150px; }
+.app--phone .list li { font-size: 13px; padding: 9px 0; gap: 8px; }
+.app--phone .list--care li { grid-template-columns: 1fr auto; gap: 0 8px; }
+.app--phone .list--care li span:not(.tagx) { grid-row: 2; font-size: 12px; color: #7A857B; }
+.app--phone .list--care .tagx { grid-column: 2; grid-row: 1 / span 2; }
+.app--phone .week { gap: 4px; margin-bottom: 10px; }
+.app--phone .week div { padding: 7px 0 12px; border-radius: 10px; }
+.app--phone .week span { font-size: 10px; }
+.app--phone .week b { font-size: 16px; }
+.app--phone .week i { bottom: 5px; width: 5px; height: 5px; }
+.app--phone .paddocks { grid-template-columns: repeat(3, 1fr); gap: 7px; margin-bottom: 12px; }
+.app--phone .pd { height: 92px; padding: 9px 8px; border-radius: 12px; font-size: 11px; line-height: 1.2; letter-spacing: -.02em; white-space: normal; }
+.app--phone .pd b { font-size: 17px; }
+.app--phone .legend { gap: 10px; font-size: 11px; flex-wrap: wrap; }
+.app--phone .legend span { gap: 5px; }
+.app--phone .legend .alert { display: none; }
+.app--phone .bars { height: 170px; gap: 8px; }
+.app--phone .bars div { gap: 3px; }
+.app--phone .bars i { border-radius: 5px 5px 2px 2px; }
+/* genealogia: de cima para baixo */
+.app--phone .ped { display: grid; grid-template-columns: 1fr; height: auto; gap: 14px; }
+.app--phone .ped__col { grid-template-columns: 1fr 1fr; height: auto; gap: 8px; align-items: stretch; }
+.app--phone .ped__col:first-child { grid-template-columns: 1fr; }
+.app--phone .ped div:not(.ped__col) { padding: 11px 12px; border-radius: 12px; }
+.app--phone .ped div.ped__me { padding: 16px 14px; }
+.app--phone .ped b { font-size: 15px; }
+.app--phone .ped .ped__me b { font-size: 20px; }
+
+@media (max-width: 599.98px) { .device { --phone: 34%; padding-right: 13%; } }
+@media (max-width: 599.98px) and (max-height: 779.98px) { .device { --phone: 27%; } }

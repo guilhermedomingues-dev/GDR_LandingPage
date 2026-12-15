@@ -238,7 +238,7 @@
   .sistema {
     --pad: clamp(20px, (100svh - 760px) * .5, 64px); /* em tela alta o conjunto desce um pouco */
     --dev-w: min(100vw - 2 * var(--gutter), (100svh - 380px) * 1.5);
-    --dev-r: .643;   /* altura do notebook em relação à largura */
+    --dev-r: .58;   /* altura do notebook em relação à largura */
     --box-h: 200px;  /* altura mínima do texto */
     --text-top: calc(var(--nav-h) + var(--pad) + var(--dev-w) * var(--dev-r) + 58px);
   }
@@ -266,9 +266,10 @@
   .step .lead { margin-top: 14px; }
   .step .lead, .step p:not(.eyebrow):not(.lead) { font-size: 17px; }
 }
-@media (max-width: 599.98px) { .sistema { --dev-w: calc(100vw - 2 * var(--gutter)); --dev-r: .845; } }
+@media (max-width: 599.98px) { .sistema { --dev-w: calc(100vw - 2 * var(--gutter)); --dev-r: .735; } }
+@media (max-width: 359.98px) { .tour__note { font-size: 11px; letter-spacing: 0; white-space: nowrap; } }
 @media (max-width: 599.98px) and (max-height: 779.98px) {
-  .sistema { --dev-r: .683; --pad: 12px; --box-h: 176px; }
+  .sistema { --dev-r: .595; --pad: 12px; --box-h: 176px; }
   .step__box { padding: 16px 20px; }
   .step__box .eyebrow, .step__num { margin-bottom: 10px; }
   .step .display { font-size: clamp(26px, 8vw, 34px); }

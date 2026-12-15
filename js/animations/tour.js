@@ -46,6 +46,7 @@ export function tourScreens(section) {
 export function tourParallax(section, { desktop = true } = {}) {
   if (!section) return;
   const device = $('[data-tour-device]', section);
+  const phone = $('[data-phone]', section);
   const [row1, row2] = $$('[data-giant-row]', section);
 
   // Entrada: do momento em que a seção aparece até encaixar no topo (o notebook já chega inteiro na tela)
@@ -53,6 +54,7 @@ export function tourParallax(section, { desktop = true } = {}) {
     scrollTrigger: { trigger: section, start: 'top bottom', end: 'top top', scrub: true },
   })
     .fromTo(device, { yPercent: desktop ? 45 : 30, scale: 0.86 }, { yPercent: 0, scale: 1, ease: 'none' }, 0)
+    .fromTo(phone, { yPercent: 30 }, { yPercent: 0, ease: 'none' }, 0) // o celular chega um pouco depois do notebook
     .fromTo(row1, { xPercent: desktop ? 14 : 8 }, { xPercent: 0, ease: 'none' }, 0)
     .fromTo(row2, { xPercent: desktop ? -12 : -6 }, { xPercent: 0, ease: 'none' }, 0);
 

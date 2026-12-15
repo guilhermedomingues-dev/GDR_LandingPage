@@ -69,6 +69,7 @@ Fotos do site (as atuais são ilustrativas, geradas por IA; troque por fotos rea
 ## Apps de cada ramo
 
 O seletor da seção "Escolha o ramo" (`#apps`) mostra um bloco `<div data-ramo="...">` por vez (`pecuaria`, `safra`, `leite`, `elite`).
+O celular ao lado do notebook é montado sozinho com as mesmas telas (`js/ui/mockup.js`): mude os dados só no HTML do notebook.
 Cada bloco tem o tour com o notebook e a galeria "Um dia...". Mantenha 5 etapas em todos: assim a altura da página não muda na troca.
 Quando um ramo for lançado, tire o "Em breve" do bloco dele e do card na seção Ramos.
 
