@@ -159,6 +159,17 @@
   max-width: 1120px;
   font-variation-settings: "opsz" 72;
 }
+/* Trecho longo em Inter: mais legível; um pouco menor porque a Inter é mais larga */
+.manifesto__body {
+  display: block;
+  margin-top: .7em;
+  font-family: var(--font-text);
+  font-weight: 500;
+  font-size: .8em;
+  line-height: 1.3;
+  letter-spacing: -.02em;
+  font-variation-settings: normal;
+}
 .manifesto__text em { font-style: normal; color: var(--field-deep); }
 .manifesto__text .w { display: inline; }
 
