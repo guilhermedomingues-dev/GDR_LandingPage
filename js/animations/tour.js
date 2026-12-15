@@ -1,4 +1,4 @@
-import { gsap, ScrollTrigger, $, $$ } from './core.js';
+import { gsap, ScrollTrigger, MQ, $, $$ } from './core.js';
 
 /**
  * Seção "O sistema": o mockup fica fixo (position: sticky) enquanto os
@@ -18,11 +18,22 @@ export function tourScreens(section) {
     steps.forEach((s) => s.classList.toggle('is-active', s.dataset.step === step));
   };
 
-  steps.forEach((step) => {
+  section.classList.add('is-tour'); // no celular, só o texto da etapa atual fica visível (CSS)
+
+  // Linha da tela em que uma etapa vira a atual. No celular é o pé do texto fixo:
+  // a troca acontece quando o próximo texto encosta no anterior.
+  const line = (i) => {
+    if (!matchMedia(MQ.stacked).matches) return '55%';
+    const box = $('.step__box', steps[Math.max(i, 0)]);
+    return `${Math.round(parseFloat(getComputedStyle(box).top) + box.offsetHeight)}px`;
+  };
+
+  steps.forEach((step, i) => {
     ScrollTrigger.create({
       trigger: step,
-      start: 'top 55%',
-      end: 'bottom 55%',
+      start: () => `top ${line(i - 1)}`,
+      // a última continua ativa até sair da tela, mesmo numa rolada rápida
+      end: () => (i === steps.length - 1 ? 'bottom top' : `bottom ${line(i)}`),
       onToggle: (self) => self.isActive && show(step.dataset.step),
     });
   });
@@ -32,7 +43,7 @@ export function tourScreens(section) {
  * Tipografia gigante atrás do produto, em camadas:
  * o notebook sobe mais rápido e as letras deslizam em velocidades diferentes.
  */
-export function tourParallax(section, { desktop = true, stacked = false } = {}) {
+export function tourParallax(section, { desktop = true } = {}) {
   if (!section) return;
   const device = $('[data-tour-device]', section);
   const [row1, row2] = $$('[data-giant-row]', section);
@@ -44,16 +55,6 @@ export function tourParallax(section, { desktop = true, stacked = false } = {}) 
     .fromTo(device, { yPercent: desktop ? 45 : 30, scale: 0.86 }, { yPercent: 0, scale: 1, ease: 'none' }, 0)
     .fromTo(row1, { xPercent: desktop ? 14 : 8 }, { xPercent: 0, ease: 'none' }, 0)
     .fromTo(row2, { xPercent: desktop ? -12 : -6 }, { xPercent: 0, ease: 'none' }, 0);
-
-  // Empilhado: cada texto some ao subir, antes de passar por cima do notebook
-  if (stacked) {
-    $$('.step', section).forEach((step) => {
-      gsap.fromTo($('.step__box', step), { opacity: 1 }, {
-        opacity: 0, ease: 'none',
-        scrollTrigger: { trigger: step, start: 'bottom bottom', end: () => `+=${window.innerHeight * 0.16}`, scrub: true },
-      });
-    });
-  }
 
   // Durante o tour as letras continuam derivando, devagar e em sentidos opostos
   gsap.timeline({ scrollTrigger: { trigger: section, start: 'top top', end: 'bottom bottom', scrub: true } })

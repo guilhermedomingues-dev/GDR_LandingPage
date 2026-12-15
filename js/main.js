@@ -45,7 +45,7 @@ if (!gsap || !ScrollTrigger) {
   $$('[data-tour]').forEach(tourScreens);
 
   gsap.matchMedia().add(MQ, (ctx) => {
-    const { desktop, pinnable, stacked, reduce } = ctx.conditions;
+    const { desktop, pinnable, reduce } = ctx.conditions;
 
     if (reduce) {
       html.classList.remove('anim');
@@ -58,7 +58,7 @@ if (!gsap || !ScrollTrigger) {
     // Ordem de cima para baixo: pins antes dos gatilhos que ficam abaixo deles
     hero($('[data-hero]'), { desktop });
     scrubText();
-    $$('[data-tour]').forEach((el) => tourParallax(el, { desktop, stacked }));
+    $$('[data-tour]').forEach((el) => tourParallax(el, { desktop }));
     const unpin = pinnable ? segments.pin() : null;
     reveal();
     mediaFromBlack();

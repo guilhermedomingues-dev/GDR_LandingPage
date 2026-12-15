@@ -11,7 +11,7 @@ export const MQ = {
   /** Altura mínima para a seção Segmentos caber inteira na tela quando fica fixa. */
   pinnable: '(min-width: 900px) and (min-height: 560px) and (prefers-reduced-motion: no-preference)',
   /** Tour empilhado (notebook em cima, texto embaixo): mesma condição do CSS. */
-  stacked: '(max-width: 599.98px), (max-width: 899.98px) and (min-height: 500px)',
+  stacked: '(max-width: 599.98px), (max-width: 899.98px) and (min-height: 700px)',
   reduce: '(prefers-reduced-motion: reduce)',
 };
 

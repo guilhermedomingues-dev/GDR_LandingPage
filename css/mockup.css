@@ -174,3 +174,64 @@ em.down { color: var(--earth); }
 .ped div.ped__me { background: var(--ink); color: #fff; padding: 28px 22px; }
 .ped .ped__me b { font-size: 24px; }
 .ped .ped__me span { color: #B9C7B5; }
+
+/* ---------- Celular ----------
+   Desenho próprio, de 480 px de largura e sem menu lateral: as letras ficam 2,5x maiores.
+   O que não cabe some na borda de baixo, como num app que rola. */
+@media (max-width: 599.98px) {
+  .device__lid { border-radius: 16px 16px 8px 8px; }
+  .device__screen { aspect-ratio: 480 / 400; }
+  .app { width: 480px; height: 400px; grid-template-columns: 1fr; font-size: 15px; }
+  .app__side, .app__search { display: none; }
+  .app__main { padding: 14px 18px; }
+  .app__avatar { margin-left: auto; width: 32px; height: 32px; }
+  .app__screen { left: 18px; right: 18px; top: 64px; bottom: 0; }
+  .app__screen h4 { font-size: 24px; margin-bottom: 12px; }
+  .app__grid2, .app__grid2--wide { grid-template-columns: 1fr; gap: 10px; }
+  .kpis, .kpis--3 { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+  .kpis .kpi:nth-child(4) { display: none; }
+  .kpis--after { margin: 10px 0 0; }
+  .kpi { padding: 10px 12px; border-radius: 12px; gap: 2px; align-content: start; }
+  .kpi span, .kpi em { font-size: 13px; line-height: 1.25; }
+  .kpi b { font-size: 22px; white-space: nowrap; }
+  .panel { padding: 12px 14px; border-radius: 12px; }
+  .panel__head { margin-bottom: 8px; }
+  .panel__head b { font-size: 15px; }
+  .panel__head span { font-size: 13px; }
+  .list li, .cats div { font-size: 15px; }
+  .tbl { font-size: 14px; letter-spacing: -.01em; }
+  .tbl th { font-size: 13px; }
+  .tbl td { padding: 7px 8px 7px 0; }
+  .tbl th { padding-right: 8px; }
+  .tbl td:last-child, .tbl th:last-child { padding-right: 0; }
+  .tagx { font-size: 13px; }
+  .chart { height: 180px; }
+  .chart__x, .bars span { font-size: 13px; }
+  .list li { padding: 9px 0; }
+  .list--care li { grid-template-columns: 138px 1fr auto; padding: 10px 0; gap: 8px; }
+  .week { gap: 6px; margin-bottom: 10px; }
+  .week div { padding: 8px 4px 12px; border-radius: 10px; }
+  .week span { font-size: 13px; }
+  .week b { font-size: 20px; }
+  .week i { bottom: 5px; }
+  .paddocks { grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+  .pd { height: 80px; padding: 10px 8px; border-radius: 12px; font-size: 12px; letter-spacing: -.03em; white-space: nowrap; }
+  .legend { gap: 14px; font-size: 13px; }
+  .legend .alert { display: none; }
+  .bars { height: 170px; gap: 14px; }
+  .ped { height: 300px; gap: 10px; }
+  .ped div:not(.ped__col) { padding: 10px 12px; border-radius: 12px; }
+  .ped div.ped__me { padding: 16px 12px; }
+  .ped b { font-size: 16px; }
+  .ped .ped__me b { font-size: 19px; }
+  .ped span { font-size: 13px; }
+}
+@media (max-width: 599.98px) and (max-height: 779.98px) {
+  .device__screen { aspect-ratio: 480 / 320; }
+  .app { height: 320px; }
+  .pd { height: 64px; padding: 8px; }
+  .pd b { font-size: 17px; }
+  .chart { height: 130px; }
+  .bars { height: 120px; }
+  .ped { height: 220px; }
+}

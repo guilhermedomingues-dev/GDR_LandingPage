@@ -28,6 +28,7 @@ body {
 img, picture, svg, video { display: block; max-width: 100%; }
 img { height: auto; }
 picture { width: 100%; height: 100%; }
+a, button, summary, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 ul, ol { list-style: none; padding: 0; }
@@ -98,12 +99,14 @@ p { text-wrap: pretty; }
 .theme-night .lead { color: var(--muted-dark); }
 
 .link {
+  padding-block: 12px; /* área de toque */
   color: var(--field-deep);
   font-weight: 500;
-  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  background: linear-gradient(currentColor, currentColor) 0 calc(100% - 11px) / 0 1px no-repeat;
   transition: background-size .4s var(--ease-out);
 }
-.link:hover { background-size: 100% 1px; }
+@media (hover: hover) { .link:hover { background-size: 100% 1px; } }
+@media (hover: none) { .link { background-size: 100% 1px; } }
 
 /* Marcação de conteúdo a preencher: fácil de achar com Ctrl+F "{{PREENCHER}}" */
 .todo {
@@ -135,12 +138,12 @@ p { text-wrap: pretty; }
   white-space: nowrap;
   transition: transform .5s var(--ease-out), background-color .5s var(--ease-out), color .5s var(--ease-out);
 }
-.btn:hover { --bg: var(--ink); transform: scale(1.03); }
-.theme-night .btn:hover, .hero .btn:hover { --bg: #fff; --fg: var(--ink); }
+@media (hover: hover) { .btn:hover { --bg: var(--ink); transform: scale(1.03); } }
+@media (hover: hover) { .theme-night .btn:hover, .hero .btn:hover { --bg: #fff; --fg: var(--ink); } }
 .btn:active { transform: scale(.98); }
 .btn .ic { transition: transform .5s var(--ease-out); }
-.btn:hover .ic--arrow { transform: translateX(3px); }
-.btn--sm { min-height: 40px; padding: 0 18px; font-size: 14px; }
+@media (hover: hover) { .btn:hover .ic--arrow { transform: translateX(3px); } }
+.btn--sm { min-height: 44px; padding: 0 18px; font-size: 14px; }
 
 .btn--glass {
   --bg: rgba(255, 255, 255, .12);
@@ -149,8 +152,8 @@ p { text-wrap: pretty; }
   backdrop-filter: blur(16px) saturate(140%);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22);
 }
-.btn--glass:hover { --bg: rgba(255, 255, 255, .24); --fg: #fff; }
-.theme-night .btn--glass:hover, .hero .btn--glass:hover { --bg: rgba(255, 255, 255, .24); --fg: #fff; }
+@media (hover: hover) { .btn--glass:hover { --bg: rgba(255, 255, 255, .24); --fg: #fff; } }
+@media (hover: hover) { .theme-night .btn--glass:hover, .hero .btn--glass:hover { --bg: rgba(255, 255, 255, .24); --fg: #fff; } }
 
 .round-btn {
   display: grid; place-items: center;
@@ -158,7 +161,7 @@ p { text-wrap: pretty; }
   box-shadow: inset 0 0 0 1px var(--line);
   transition: background-color .4s var(--ease-out), color .4s var(--ease-out), transform .4s var(--ease-out);
 }
-.round-btn:hover { background: var(--ink); color: #fff; transform: scale(1.05); }
+@media (hover: hover) { .round-btn:hover { background: var(--ink); color: #fff; transform: scale(1.05); } }
 .round-btn:disabled { opacity: .35; pointer-events: none; }
 
 /* ---------- Pílulas / chips ---------- */

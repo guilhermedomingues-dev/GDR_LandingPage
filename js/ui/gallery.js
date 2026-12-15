@@ -44,6 +44,9 @@ export function initGallery(root) {
     if (e.animationName === 'galleryfill' && playing && inView) goTo((idx + 1) % items.length);
   });
 
+  // O dedo manda: um swipe logo depois do avanço automático também conta
+  track.addEventListener('touchstart', () => { programmatic = false; }, { passive: true });
+
   // Swipe/arrasto: descobre o slide mais perto do centro
   let st;
   track.addEventListener('scroll', () => {

@@ -38,6 +38,7 @@ export function initNav() {
   const menu = nav.querySelector('.nav__links');
   const setOpen = (open) => {
     nav.classList.toggle('is-open', open);
+    toggle.querySelector('use').setAttribute('href', open ? '#i-plus' : '#i-menu');
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
   };
