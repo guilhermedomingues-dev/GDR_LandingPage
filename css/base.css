@@ -76,16 +76,12 @@ p { text-wrap: pretty; }
   font-variation-settings: "opsz" 96;
 }
 .eyebrow {
-  display: inline-flex; align-items: center; gap: 10px;
+  display: inline-flex; align-items: center;
   font-size: var(--fs-small);
   font-weight: 500;
   letter-spacing: .02em;
   color: var(--field-deep);
   margin-bottom: 24px;
-}
-.eyebrow::before {
-  content: ""; width: 6px; height: 6px; border-radius: 50%;
-  background: currentColor;
 }
 .theme-night .eyebrow { color: var(--field-light); }
 
