@@ -622,6 +622,7 @@
 .cta .display { font-size: clamp(48px, 7.6vw, 112px); margin-inline: auto; }
 .cta .lead { margin-top: 24px; color: rgba(255,255,255,.85); }
 .cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 40px; }
+.cta__form { margin-top: 20px; }
 @media (max-width: 599.98px) {
   .cta { min-height: 84svh; }
   .cta .display { font-size: clamp(32px, 10.4vw, 48px); }
