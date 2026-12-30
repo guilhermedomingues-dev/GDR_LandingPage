@@ -48,4 +48,5 @@ Escreva em português do Brasil, como uma conversa entre pessoas que trabalham n
 - Cada ramo tem o seu próprio app. O app geral que juntaria todos (o "Hub") e a IA dele foram suspensos: não cite nenhum dos dois no site.
 - Os dados das telas do notebook são de exemplo e precisam continuar identificados assim.
 - Não invente números, clientes, depoimentos, preços nem prazos. Se faltar um dado, pergunte.
-- Não volte a colocar números da fazenda da família (hectares, cabeças, anos de pecuária). A história da família na seção Origem pode ficar.
+- Não volte a colocar números da fazenda da família (hectares, cabeças, anos de pecuária).
+- Apresente o GDR como grupo. Diga que ele nasceu dentro da fazenda, sem citar família nem "fazenda da família", e sem fotos que sugiram avô, pai e filho. "Grupo Domingues Rural" é o nome do grupo e continua valendo.

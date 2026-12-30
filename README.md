@@ -63,7 +63,7 @@ Fotos do site (as atuais são ilustrativas, geradas por IA; troque por fotos rea
 | `cocheira-manha`, `treino-pista`, `cuidados-casco` | Galeria do Elite | 16:10 |
 | `fechamento-mes` | Último destaque de todas as galerias | 16:10 |
 | `segmento-gado-corte`, `segmento-graos`, `segmento-gado-leiteiro`, `segmento-animais-esporte` | Segmentos | Vertical 4:5 |
-| `familia-fazenda` | Origem | Vertical 4:5 |
+| `ronda-pasto` | Origem (a mesma da galeria do Pecuária) | Cortada em 4:5 no computador |
 | `cta-por-do-sol-aereo` | CTA final | Drone ao pôr do sol |
 
 ## Apps de cada ramo
